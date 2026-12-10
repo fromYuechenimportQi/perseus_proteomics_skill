@@ -1,0 +1,3 @@
+interface:
+  display_name: "Perseus Activities and Workflow XML"
+  short_description: "Find Perseus activities and generate runnable session XML"

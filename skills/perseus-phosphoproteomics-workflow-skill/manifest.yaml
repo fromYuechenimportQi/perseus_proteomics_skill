@@ -1,0 +1,3 @@
+always_load:
+  - ../perseus-proteomics-router/references/installation.md
+  - references/workflow-templates.md

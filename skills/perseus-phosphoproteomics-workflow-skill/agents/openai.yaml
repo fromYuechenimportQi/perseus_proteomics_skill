@@ -1,0 +1,3 @@
+interface:
+  display_name: "Perseus Phosphoproteomics Workflows"
+  short_description: "Adapt and run MaxQuant DDA and Spectronaut DIA workflows"

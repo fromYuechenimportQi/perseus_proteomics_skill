@@ -1,0 +1,2575 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WorkflowDataXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Nodes>
+    <WorkflowNodeXml>
+      <TypeName>LoadNode</TypeName>
+      <Name>Generic matrix upload</Name>
+      <FillColor>-32</FillColor>
+      <LineColor>-10496</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>30</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <PerseusLoadMatrixParamWf Type="BaseLib.Param.PerseusLoadMatrixParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="File">
+            <Value>PATH_TO_INPUT/spectronaut-phosphosites.tsv
+PG.Genes;PG.ProteinDescriptions;PG.UniProtIds;PTM.ProteinId;PTM.CollapseKey;PTM.Multiplicity;PTM.ModificationTitle;PTM.SiteAA;PTM.SiteLocation;PTM.FlankingRegion;[1] Group01_Condition01_Set01_9.raw.PTM.SiteProbability;[2] Group01_Condition01_Set02_2.raw.PTM.SiteProbability;[3] Group01_Condition01_Set02_7.raw.PTM.SiteProbability;[4] Group01_Condition01_Set02_8.raw.PTM.SiteProbability;[5] Group01_Condition02_Set01_5.raw.PTM.SiteProbability;[6] Group01_Condition02_Set01_7.raw.PTM.SiteProbability;[7] Group01_Condition02_Set02_1.raw.PTM.SiteProbability;[8] Group01_Condition02_Set02_3.raw.PTM.SiteProbability;[9] Group01_Condition03_Set01_1.raw.PTM.SiteProbability;[10] Group01_Condition03_Set02_3.raw.PTM.SiteProbability;[11] Group01_Condition03_Set02_4.raw.PTM.SiteProbability;[12] Group01_Condition03_Set02_5.raw.PTM.SiteProbability;[13] Group02_Condition01_Set01_3.raw.PTM.SiteProbability;[14] Group02_Condition01_Set01_6.raw.PTM.SiteProbability;[15] Group02_Condition01_Set01_7.raw.PTM.SiteProbability;[16] Group02_Condition01_Set01_8.raw.PTM.SiteProbability;[17] Group02_Condition03_Set01_2.raw.PTM.SiteProbability;[18] Group02_Condition03_Set01_3.raw.PTM.SiteProbability;[19] Group02_Condition03_Set01_5.raw.PTM.SiteProbability;[20] Group03_Condition01_Set01_1.raw.PTM.SiteProbability;[21] Group03_Condition01_Set01_2.raw.PTM.SiteProbability;[22] Group03_Condition01_Set01_3.raw.PTM.SiteProbability;[23] Group03_Condition01_Set01_4.raw.PTM.SiteProbability;[24] Group03_Condition03_Set01_1.raw.PTM.SiteProbability;[25] Group03_Condition03_Set01_3.raw.PTM.SiteProbability;[26] Group03_Condition03_Set01_4.raw.PTM.SiteProbability;[27] Group03_Condition03_Set01_5.raw.PTM.SiteProbability;[28] Group04_Condition01_Set01_1.raw.PTM.SiteProbability;[29] Group04_Condition01_Set01_2.raw.PTM.SiteProbability;[30] Group04_Condition01_Set01_3.raw.PTM.SiteProbability;[31] Group04_Condition01_Set01_4.raw.PTM.SiteProbability;[32] Group04_Condition01_Set01_5.raw.PTM.SiteProbability;[33] Group04_Condition03_Set01_1.raw.PTM.SiteProbability;[34] Group04_Condition03_Set01_2.raw.PTM.SiteProbability;[35] Group04_Condition03_Set01_3.raw.PTM.SiteProbability;[1] Group01_Condition01_Set01_9.raw.PTM.Quantity;[2] Group01_Condition01_Set02_2.raw.PTM.Quantity;[3] Group01_Condition01_Set02_7.raw.PTM.Quantity;[4] Group01_Condition01_Set02_8.raw.PTM.Quantity;[5] Group01_Condition02_Set01_5.raw.PTM.Quantity;[6] Group01_Condition02_Set01_7.raw.PTM.Quantity;[7] Group01_Condition02_Set02_1.raw.PTM.Quantity;[8] Group01_Condition02_Set02_3.raw.PTM.Quantity;[9] Group01_Condition03_Set01_1.raw.PTM.Quantity;[10] Group01_Condition03_Set02_3.raw.PTM.Quantity;[11] Group01_Condition03_Set02_4.raw.PTM.Quantity;[12] Group01_Condition03_Set02_5.raw.PTM.Quantity;[13] Group02_Condition01_Set01_3.raw.PTM.Quantity;[14] Group02_Condition01_Set01_6.raw.PTM.Quantity;[15] Group02_Condition01_Set01_7.raw.PTM.Quantity;[16] Group02_Condition01_Set01_8.raw.PTM.Quantity;[17] Group02_Condition03_Set01_2.raw.PTM.Quantity;[18] Group02_Condition03_Set01_3.raw.PTM.Quantity;[19] Group02_Condition03_Set01_5.raw.PTM.Quantity;[20] Group03_Condition01_Set01_1.raw.PTM.Quantity;[21] Group03_Condition01_Set01_2.raw.PTM.Quantity;[22] Group03_Condition01_Set01_3.raw.PTM.Quantity;[23] Group03_Condition01_Set01_4.raw.PTM.Quantity;[24] Group03_Condition03_Set01_1.raw.PTM.Quantity;[25] Group03_Condition03_Set01_3.raw.PTM.Quantity;[26] Group03_Condition03_Set01_4.raw.PTM.Quantity;[27] Group03_Condition03_Set01_5.raw.PTM.Quantity;[28] Group04_Condition01_Set01_1.raw.PTM.Quantity;[29] Group04_Condition01_Set01_2.raw.PTM.Quantity;[30] Group04_Condition01_Set01_3.raw.PTM.Quantity;[31] Group04_Condition01_Set01_4.raw.PTM.Quantity;[32] Group04_Condition01_Set01_5.raw.PTM.Quantity;[33] Group04_Condition03_Set01_1.raw.PTM.Quantity;[34] Group04_Condition03_Set01_2.raw.PTM.Quantity;[35] Group04_Condition03_Set01_3.raw.PTM.Quantity
+45;46;47;48;49;50;51;52;53;54;55;56;57;58;59;60;61;62;63;64;65;66;67;68;69;70;71;72;73;74;75;76;77;78;79
+8;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;39;40;41;42;43;44
+7;6;5
+0;1;2;3;9;4
+
+False</Value>
+            <MainFilterParameters>
+              <ArrayOfParameters />
+            </MainFilterParameters>
+            <NumericalFilterParameters>
+              <ArrayOfParameters />
+            </NumericalFilterParameters>
+          </PerseusLoadMatrixParamWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Limit rows">
+            <Value>false</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Number of rows">
+                    <Value>1000</Value>
+                  </IntParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix1</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>68</Y>
+      <Id>1</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on categorical column</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>106</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Column">
+            <Value>1</Value>
+            <Values>
+              <Item>PTM.SiteAA</Item>
+              <Item>PTM.ModificationTitle</Item>
+              <Item>PTM.Multiplicity</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>C</Item>
+                      <Item>M</Item>
+                      <Item>S</Item>
+                      <Item>T</Item>
+                      <Item>Y</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>2</Item>
+                    </Value>
+                    <Values>
+                      <Item>Carbamidomethyl (C)</Item>
+                      <Item>Oxidation (M)</Item>
+                      <Item>Phospho (STY)</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>1</Item>
+                      <Item>2</Item>
+                      <Item>3</Item>
+                      <Item>4</Item>
+                      <Item>5</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>1</Value>
+            <Values>
+              <Item>Remove matching rows</Item>
+              <Item>Keep matching rows</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical column</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix2</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>145</Y>
+      <Id>2</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Categorical annotation rows</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>182</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Action">
+            <Value>0</Value>
+            <Values>
+              <Item>Create</Item>
+              <Item>Create from experiment name</Item>
+              <Item>Edit</Item>
+              <Item>Rename</Item>
+              <Item>Delete</Item>
+              <Item>Write template file</Item>
+              <Item>Read from file</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Row name">
+                    <Value>Grouping1</Value>
+                  </StringParamWf>
+                  <DictionaryStringValueParamWf Type="BaseLib.Param.DictionaryStringValueParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values">
+                    <Value>
+                      <Dictionary>
+                        <Item>
+                          <Key>
+                            <string>[1] Group01_Condition01_Set01_9.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[2] Group01_Condition01_Set02_2.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[3] Group01_Condition01_Set02_7.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[4] Group01_Condition01_Set02_8.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[5] Group01_Condition02_Set01_5.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[6] Group01_Condition02_Set01_7.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[7] Group01_Condition02_Set02_1.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[8] Group01_Condition02_Set02_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[9] Group01_Condition03_Set01_1.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[10] Group01_Condition03_Set02_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[11] Group01_Condition03_Set02_4.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[12] Group01_Condition03_Set02_5.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp1_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[13] Group02_Condition01_Set01_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp2_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[14] Group02_Condition01_Set01_6.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp2_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[15] Group02_Condition01_Set01_7.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp2_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[16] Group02_Condition01_Set01_8.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp2_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[17] Group02_Condition03_Set01_2.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp2_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[18] Group02_Condition03_Set01_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp2_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[19] Group02_Condition03_Set01_5.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp2_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[20] Group03_Condition01_Set01_1.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[21] Group03_Condition01_Set01_2.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[22] Group03_Condition01_Set01_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[23] Group03_Condition01_Set01_4.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[24] Group03_Condition03_Set01_1.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[25] Group03_Condition03_Set01_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[26] Group03_Condition03_Set01_4.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[27] Group03_Condition03_Set01_5.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp3_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[28] Group04_Condition01_Set01_1.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[29] Group04_Condition01_Set01_2.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[30] Group04_Condition01_Set01_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[31] Group04_Condition01_Set01_4.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[32] Group04_Condition01_Set01_5.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[33] Group04_Condition03_Set01_1.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[34] Group04_Condition03_Set01_2.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>[35] Group04_Condition03_Set01_3.raw.PTM.Quantity</string>
+                          </Key>
+                          <Value>
+                            <string>grp4_cond3</string>
+                          </Value>
+                        </Item>
+                      </Dictionary>
+                    </Value>
+                  </DictionaryStringValueParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Name">
+                    <Value>Grouping</Value>
+                  </StringParamWf>
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Pattern">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>..._01,02,03</Item>
+                      <Item>(LFQ) intensity ..._01,02,03</Item>
+                      <Item>(Normalized) ratio H/L ..._01,02,03</Item>
+                      <Item>match regular expression</Item>
+                      <Item>replace regular expression</Item>
+                    </Values>
+                    <SubParams>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Regex">
+                            <Value></Value>
+                          </StringParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Regex">
+                            <Value></Value>
+                          </StringParamWf>
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Replace with">
+                            <Value></Value>
+                          </StringParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                    </SubParams>
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                    <SubParams />
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                  </SingleChoiceParamWf>
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="New name">
+                    <Value></Value>
+                  </StringParamWf>
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="New description">
+                    <Value></Value>
+                  </StringParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <FileParamWf Type="BaseLib.Param.FileParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Output file">
+                    <Value>Groups.txt</Value>
+                  </FileParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <FileParamWf Type="BaseLib.Param.FileParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Input file">
+                    <Value></Value>
+                  </FileParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>2</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix3</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>220</Y>
+      <Id>3</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Transform</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>258</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Transformation">
+            <Value>log2(x)</Value>
+          </StringParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+              <Item>6</Item>
+              <Item>7</Item>
+              <Item>8</Item>
+              <Item>9</Item>
+              <Item>10</Item>
+              <Item>11</Item>
+              <Item>12</Item>
+              <Item>13</Item>
+              <Item>14</Item>
+              <Item>15</Item>
+              <Item>16</Item>
+              <Item>17</Item>
+              <Item>18</Item>
+              <Item>19</Item>
+              <Item>20</Item>
+              <Item>21</Item>
+              <Item>22</Item>
+              <Item>23</Item>
+              <Item>24</Item>
+              <Item>25</Item>
+              <Item>26</Item>
+              <Item>27</Item>
+              <Item>28</Item>
+              <Item>29</Item>
+              <Item>30</Item>
+              <Item>31</Item>
+              <Item>32</Item>
+              <Item>33</Item>
+              <Item>34</Item>
+            </Value>
+            <Values>
+              <Item>[1] Group01_Condition01_Set01_9.raw.PTM.Quantity</Item>
+              <Item>[2] Group01_Condition01_Set02_2.raw.PTM.Quantity</Item>
+              <Item>[3] Group01_Condition01_Set02_7.raw.PTM.Quantity</Item>
+              <Item>[4] Group01_Condition01_Set02_8.raw.PTM.Quantity</Item>
+              <Item>[5] Group01_Condition02_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[6] Group01_Condition02_Set01_7.raw.PTM.Quantity</Item>
+              <Item>[7] Group01_Condition02_Set02_1.raw.PTM.Quantity</Item>
+              <Item>[8] Group01_Condition02_Set02_3.raw.PTM.Quantity</Item>
+              <Item>[9] Group01_Condition03_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[10] Group01_Condition03_Set02_3.raw.PTM.Quantity</Item>
+              <Item>[11] Group01_Condition03_Set02_4.raw.PTM.Quantity</Item>
+              <Item>[12] Group01_Condition03_Set02_5.raw.PTM.Quantity</Item>
+              <Item>[13] Group02_Condition01_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[14] Group02_Condition01_Set01_6.raw.PTM.Quantity</Item>
+              <Item>[15] Group02_Condition01_Set01_7.raw.PTM.Quantity</Item>
+              <Item>[16] Group02_Condition01_Set01_8.raw.PTM.Quantity</Item>
+              <Item>[17] Group02_Condition03_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[18] Group02_Condition03_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[19] Group02_Condition03_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[20] Group03_Condition01_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[21] Group03_Condition01_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[22] Group03_Condition01_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[23] Group03_Condition01_Set01_4.raw.PTM.Quantity</Item>
+              <Item>[24] Group03_Condition03_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[25] Group03_Condition03_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[26] Group03_Condition03_Set01_4.raw.PTM.Quantity</Item>
+              <Item>[27] Group03_Condition03_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[28] Group04_Condition01_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[29] Group04_Condition01_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[30] Group04_Condition01_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[31] Group04_Condition01_Set01_4.raw.PTM.Quantity</Item>
+              <Item>[32] Group04_Condition01_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[33] Group04_Condition03_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[34] Group04_Condition03_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[35] Group04_Condition03_Set01_3.raw.PTM.Quantity</Item>
+              <Item>PTM.SiteLocation</Item>
+              <Item>[1] Group01_Condition01_Set01_9.raw.PTM.SiteProbability</Item>
+              <Item>[2] Group01_Condition01_Set02_2.raw.PTM.SiteProbability</Item>
+              <Item>[3] Group01_Condition01_Set02_7.raw.PTM.SiteProbability</Item>
+              <Item>[4] Group01_Condition01_Set02_8.raw.PTM.SiteProbability</Item>
+              <Item>[5] Group01_Condition02_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[6] Group01_Condition02_Set01_7.raw.PTM.SiteProbability</Item>
+              <Item>[7] Group01_Condition02_Set02_1.raw.PTM.SiteProbability</Item>
+              <Item>[8] Group01_Condition02_Set02_3.raw.PTM.SiteProbability</Item>
+              <Item>[9] Group01_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[10] Group01_Condition03_Set02_3.raw.PTM.SiteProbability</Item>
+              <Item>[11] Group01_Condition03_Set02_4.raw.PTM.SiteProbability</Item>
+              <Item>[12] Group01_Condition03_Set02_5.raw.PTM.SiteProbability</Item>
+              <Item>[13] Group02_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[14] Group02_Condition01_Set01_6.raw.PTM.SiteProbability</Item>
+              <Item>[15] Group02_Condition01_Set01_7.raw.PTM.SiteProbability</Item>
+              <Item>[16] Group02_Condition01_Set01_8.raw.PTM.SiteProbability</Item>
+              <Item>[17] Group02_Condition03_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[18] Group02_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[19] Group02_Condition03_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[20] Group03_Condition01_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[21] Group03_Condition01_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[22] Group03_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[23] Group03_Condition01_Set01_4.raw.PTM.SiteProbability</Item>
+              <Item>[24] Group03_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[25] Group03_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[26] Group03_Condition03_Set01_4.raw.PTM.SiteProbability</Item>
+              <Item>[27] Group03_Condition03_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[28] Group04_Condition01_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[29] Group04_Condition01_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[30] Group04_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[31] Group04_Condition01_Set01_4.raw.PTM.SiteProbability</Item>
+              <Item>[32] Group04_Condition01_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[33] Group04_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[34] Group04_Condition03_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[35] Group04_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>3</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix4</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>296</Y>
+      <Id>4</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Add annotation</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>334</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Source">
+            <Value>2</Value>
+            <Values>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\Ath_AGI_LOCUS_TAIR10_Aug2012.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\chromosomeAnnot.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.arabidopsis_thaliana.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.arabidopsis_thaliana.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.caenorhabditis_elegans.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.homo_sapiens.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.mus_musculus.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.pseudomonas_aeruginosa_(strain_atcc_15692___pao1___1c___prs_101___lmg_12228).txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mapman_transcripts.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\new_mapman_annot.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\opotimized mapman-update with class.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\opotimized mapman-update with class_yxl.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\RGI_rice_annotation_ver2.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\rice_annot.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\Sce_annotation.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\transfacAnnot.txt.gz</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="BINCODE column">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>NAME</Item>
+                      <Item>IDENTIFIER</Item>
+                      <Item>DESCRIPTION</Item>
+                      <Item>TYPE</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="ENSG column">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>Chromosome</Item>
+                      <Item>Base pair index</Item>
+                      <Item>Orientation</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                      <Item>1</Item>
+                      <Item>2</Item>
+                      <Item>3</Item>
+                      <Item>4</Item>
+                      <Item>5</Item>
+                      <Item>6</Item>
+                      <Item>7</Item>
+                      <Item>8</Item>
+                      <Item>9</Item>
+                      <Item>10</Item>
+                      <Item>11</Item>
+                      <Item>12</Item>
+                      <Item>13</Item>
+                      <Item>14</Item>
+                      <Item>15</Item>
+                      <Item>16</Item>
+                      <Item>17</Item>
+                      <Item>18</Item>
+                      <Item>19</Item>
+                      <Item>20</Item>
+                      <Item>21</Item>
+                      <Item>22</Item>
+                      <Item>23</Item>
+                      <Item>24</Item>
+                      <Item>25</Item>
+                      <Item>26</Item>
+                      <Item>28</Item>
+                      <Item>29</Item>
+                      <Item>30</Item>
+                      <Item>31</Item>
+                      <Item>32</Item>
+                      <Item>33</Item>
+                      <Item>34</Item>
+                      <Item>35</Item>
+                      <Item>36</Item>
+                      <Item>37</Item>
+                      <Item>38</Item>
+                      <Item>39</Item>
+                      <Item>40</Item>
+                      <Item>41</Item>
+                    </Value>
+                    <Values>
+                      <Item>GOBP name</Item>
+                      <Item>GOMF name</Item>
+                      <Item>GOCC name</Item>
+                      <Item>GOBP slim name</Item>
+                      <Item>GOCC slim name</Item>
+                      <Item>KEGG name</Item>
+                      <Item>Pfam</Item>
+                      <Item>GSEA</Item>
+                      <Item>Keywords</Item>
+                      <Item>Corum</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOBP slim</Item>
+                      <Item>GOCC slim</Item>
+                      <Item>ENSG</Item>
+                      <Item>ENSP</Item>
+                      <Item>ENST</Item>
+                      <Item>Isoform ID</Item>
+                      <Item>Flybase</Item>
+                      <Item>Gene name</Item>
+                      <Item>Interpro</Item>
+                      <Item>Interpro name</Item>
+                      <Item>KEGG</Item>
+                      <Item>MGI</Item>
+                      <Item>MIM</Item>
+                      <Item>PDB</Item>
+                      <Item>Pfam</Item>
+                      <Item>PRINTS</Item>
+                      <Item>PRINTS name</Item>
+                      <Item>Prosite</Item>
+                      <Item>Prosite name</Item>
+                      <Item>Protein name</Item>
+                      <Item>Reactome</Item>
+                      <Item>SGD</Item>
+                      <Item>SMART</Item>
+                      <Item>SMART name</Item>
+                      <Item>Taxonomy</Item>
+                      <Item>UniProt names</Item>
+                      <Item>WormBase</Item>
+                      <Item>EC</Item>
+                      <Item>eggNOG</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>GOBP name</Item>
+                      <Item>GOMF name</Item>
+                      <Item>GOCC name</Item>
+                      <Item>GOBP slim name</Item>
+                      <Item>GOCC slim name</Item>
+                      <Item>KEGG name</Item>
+                      <Item>Pfam</Item>
+                      <Item>GSEA</Item>
+                      <Item>Keywords</Item>
+                      <Item>Corum</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOBP slim</Item>
+                      <Item>GOCC slim</Item>
+                      <Item>ENSG</Item>
+                      <Item>ENSP</Item>
+                      <Item>ENST</Item>
+                      <Item>Isoform ID</Item>
+                      <Item>Flybase</Item>
+                      <Item>Gene name</Item>
+                      <Item>Interpro</Item>
+                      <Item>Interpro name</Item>
+                      <Item>KEGG</Item>
+                      <Item>MGI</Item>
+                      <Item>MIM</Item>
+                      <Item>PDB</Item>
+                      <Item>Pfam</Item>
+                      <Item>PRINTS</Item>
+                      <Item>PRINTS name</Item>
+                      <Item>Prosite</Item>
+                      <Item>Prosite name</Item>
+                      <Item>Protein name</Item>
+                      <Item>Reactome</Item>
+                      <Item>SGD</Item>
+                      <Item>SMART</Item>
+                      <Item>SMART name</Item>
+                      <Item>Taxonomy</Item>
+                      <Item>UniProt names</Item>
+                      <Item>WormBase</Item>
+                      <Item>EC</Item>
+                      <Item>eggNOG</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>GOBP name</Item>
+                      <Item>GOMF name</Item>
+                      <Item>GOCC name</Item>
+                      <Item>GOBP slim name</Item>
+                      <Item>GOCC slim name</Item>
+                      <Item>KEGG name</Item>
+                      <Item>Pfam</Item>
+                      <Item>GSEA</Item>
+                      <Item>Keywords</Item>
+                      <Item>Corum</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOBP slim</Item>
+                      <Item>GOCC slim</Item>
+                      <Item>ENSG</Item>
+                      <Item>ENSP</Item>
+                      <Item>ENST</Item>
+                      <Item>Isoform ID</Item>
+                      <Item>Flybase</Item>
+                      <Item>Gene name</Item>
+                      <Item>Interpro</Item>
+                      <Item>Interpro name</Item>
+                      <Item>KEGG</Item>
+                      <Item>MGI</Item>
+                      <Item>MIM</Item>
+                      <Item>PDB</Item>
+                      <Item>Pfam</Item>
+                      <Item>PRINTS</Item>
+                      <Item>PRINTS name</Item>
+                      <Item>Prosite</Item>
+                      <Item>Prosite name</Item>
+                      <Item>Protein name</Item>
+                      <Item>Reactome</Item>
+                      <Item>SGD</Item>
+                      <Item>SMART</Item>
+                      <Item>SMART name</Item>
+                      <Item>Taxonomy</Item>
+                      <Item>UniProt names</Item>
+                      <Item>WormBase</Item>
+                      <Item>EC</Item>
+                      <Item>eggNOG</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>GOBP name</Item>
+                      <Item>GOMF name</Item>
+                      <Item>GOCC name</Item>
+                      <Item>GOBP slim name</Item>
+                      <Item>GOCC slim name</Item>
+                      <Item>KEGG name</Item>
+                      <Item>Pfam</Item>
+                      <Item>GSEA</Item>
+                      <Item>Keywords</Item>
+                      <Item>Corum</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOBP slim</Item>
+                      <Item>GOCC slim</Item>
+                      <Item>ENSG</Item>
+                      <Item>ENSP</Item>
+                      <Item>ENST</Item>
+                      <Item>Isoform ID</Item>
+                      <Item>Flybase</Item>
+                      <Item>Gene name</Item>
+                      <Item>Interpro</Item>
+                      <Item>Interpro name</Item>
+                      <Item>KEGG</Item>
+                      <Item>MGI</Item>
+                      <Item>MIM</Item>
+                      <Item>PDB</Item>
+                      <Item>Pfam</Item>
+                      <Item>PRINTS</Item>
+                      <Item>PRINTS name</Item>
+                      <Item>Prosite</Item>
+                      <Item>Prosite name</Item>
+                      <Item>Protein name</Item>
+                      <Item>Reactome</Item>
+                      <Item>SGD</Item>
+                      <Item>SMART</Item>
+                      <Item>SMART name</Item>
+                      <Item>Taxonomy</Item>
+                      <Item>UniProt names</Item>
+                      <Item>WormBase</Item>
+                      <Item>EC</Item>
+                      <Item>eggNOG</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>GOBP name</Item>
+                      <Item>GOMF name</Item>
+                      <Item>GOCC name</Item>
+                      <Item>GOBP slim name</Item>
+                      <Item>GOCC slim name</Item>
+                      <Item>KEGG name</Item>
+                      <Item>Pfam</Item>
+                      <Item>GSEA</Item>
+                      <Item>Keywords</Item>
+                      <Item>Corum</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOBP slim</Item>
+                      <Item>GOCC slim</Item>
+                      <Item>ENSG</Item>
+                      <Item>ENSP</Item>
+                      <Item>ENST</Item>
+                      <Item>Isoform ID</Item>
+                      <Item>Flybase</Item>
+                      <Item>Gene name</Item>
+                      <Item>Interpro</Item>
+                      <Item>Interpro name</Item>
+                      <Item>KEGG</Item>
+                      <Item>MGI</Item>
+                      <Item>MIM</Item>
+                      <Item>PDB</Item>
+                      <Item>Pfam</Item>
+                      <Item>PRINTS</Item>
+                      <Item>PRINTS name</Item>
+                      <Item>Prosite</Item>
+                      <Item>Prosite name</Item>
+                      <Item>Protein name</Item>
+                      <Item>Reactome</Item>
+                      <Item>SGD</Item>
+                      <Item>SMART</Item>
+                      <Item>SMART name</Item>
+                      <Item>Taxonomy</Item>
+                      <Item>UniProt names</Item>
+                      <Item>WormBase</Item>
+                      <Item>EC</Item>
+                      <Item>eggNOG</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>GOBP name</Item>
+                      <Item>GOMF name</Item>
+                      <Item>GOCC name</Item>
+                      <Item>GOBP slim name</Item>
+                      <Item>GOCC slim name</Item>
+                      <Item>KEGG name</Item>
+                      <Item>Pfam</Item>
+                      <Item>GSEA</Item>
+                      <Item>Keywords</Item>
+                      <Item>Corum</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOBP slim</Item>
+                      <Item>GOCC slim</Item>
+                      <Item>ENSG</Item>
+                      <Item>ENSP</Item>
+                      <Item>ENST</Item>
+                      <Item>Isoform ID</Item>
+                      <Item>Flybase</Item>
+                      <Item>Gene name</Item>
+                      <Item>Interpro</Item>
+                      <Item>Interpro name</Item>
+                      <Item>KEGG</Item>
+                      <Item>MGI</Item>
+                      <Item>MIM</Item>
+                      <Item>PDB</Item>
+                      <Item>Pfam</Item>
+                      <Item>PRINTS</Item>
+                      <Item>PRINTS name</Item>
+                      <Item>Prosite</Item>
+                      <Item>Prosite name</Item>
+                      <Item>Protein name</Item>
+                      <Item>Reactome</Item>
+                      <Item>SGD</Item>
+                      <Item>SMART</Item>
+                      <Item>SMART name</Item>
+                      <Item>Taxonomy</Item>
+                      <Item>UniProt names</Item>
+                      <Item>WormBase</Item>
+                      <Item>EC</Item>
+                      <Item>eggNOG</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>old_UniProt</Item>
+                      <Item>DESCRIPTION</Item>
+                      <Item>suba3</Item>
+                      <Item>suba3 short</Item>
+                      <Item>bin new</Item>
+                      <Item>Mapman new</Item>
+                      <Item>bin1 new</Item>
+                      <Item>bin_short new</Item>
+                      <Item>gene name</Item>
+                      <Item>protein name</Item>
+                      <Item>Class</Item>
+                      <Item>YXL_gene_name</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>DESCRIPTION</Item>
+                      <Item>suba3</Item>
+                      <Item>suba3 short</Item>
+                      <Item>bin new</Item>
+                      <Item>Mapman new</Item>
+                      <Item>bin1 new</Item>
+                      <Item>bin_short new</Item>
+                      <Item>gene name</Item>
+                      <Item>protein name</Item>
+                      <Item>Class</Item>
+                      <Item>suba5</Item>
+                      <Item>suba5 short</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>DESCRIPTION</Item>
+                      <Item>suba3</Item>
+                      <Item>suba3 short</Item>
+                      <Item>bin new</Item>
+                      <Item>Mapman new</Item>
+                      <Item>bin1 new</Item>
+                      <Item>bin_short new</Item>
+                      <Item>gene name</Item>
+                      <Item>protein name</Item>
+                      <Item>Class</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>DESCRIPTION</Item>
+                      <Item>suba3</Item>
+                      <Item>suba3 short</Item>
+                      <Item>bin new</Item>
+                      <Item>Mapman new</Item>
+                      <Item>bin1 new</Item>
+                      <Item>bin_short new</Item>
+                      <Item>gene name</Item>
+                      <Item>protein name</Item>
+                      <Item>Class</Item>
+                      <Item>YXL_gene_name</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>annotation</Item>
+                      <Item>Gene Symbol(s)</Item>
+                      <Item>Loci</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOMF Name</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOBP Name</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOCC Name</Item>
+                      <Item>tair</Item>
+                      <Item>tair function</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="UniProt column">
+                    <Value>2</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>msu_gene_id</Item>
+                      <Item>rap_gene_id</Item>
+                      <Item>Description</Item>
+                      <Item>gene_symbol</Item>
+                      <Item>gene_name</Item>
+                      <Item>tair</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOCC name</Item>
+                      <Item>GOMF</Item>
+                      <Item>GOMF name</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOBP name</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name=" column">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>UniProt</Item>
+                      <Item>Protein name</Item>
+                      <Item>Gene name</Item>
+                      <Item>ORF</Item>
+                      <Item>GOBP</Item>
+                      <Item>GOCC</Item>
+                      <Item>GOMF</Item>
+                      <Item>SGD</Item>
+                      <Item>KEGG</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="ENSG column">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>PG.Genes</Item>
+                      <Item>PG.ProteinDescriptions</Item>
+                      <Item>PG.UniProtIds</Item>
+                      <Item>PTM.ProteinId</Item>
+                      <Item>PTM.FlankingRegion</Item>
+                      <Item>PTM.CollapseKey</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Annotations to be added" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>TRANSFAC sites</Item>
+                      <Item>TRANSFAC factors</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Additional sources" Repeats="false">
+            <Value />
+            <Values>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\Ath_AGI_LOCUS_TAIR10_Aug2012.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\chromosomeAnnot.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.arabidopsis_thaliana.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.arabidopsis_thaliana.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.caenorhabditis_elegans.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.homo_sapiens.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.mus_musculus.txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mainAnnot.pseudomonas_aeruginosa_(strain_atcc_15692___pao1___1c___prs_101___lmg_12228).txt.gz</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\mapman_transcripts.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\new_mapman_annot.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\opotimized mapman-update with class.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\opotimized mapman-update with class_yxl.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\RGI_rice_annotation_ver2.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\rice_annot.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\Sce_annotation.txt</Item>
+              <Item>D:\Perseus_v3.0.1.0\Perseus_v3.0.1.0\bin\conf\annotations\transfacAnnot.txt.gz</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>4</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix5</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>372</Y>
+      <Id>5</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on valid values</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>410</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Min. valids">
+            <Value>1</Value>
+            <Values>
+              <Item>Number</Item>
+              <Item>Percentage</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number of values">
+                    <Value>3</Value>
+                  </IntParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage of values">
+                    <Value>70</Value>
+                  </IntParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>2</Value>
+            <Values>
+              <Item>In total</Item>
+              <Item>In each group</Item>
+              <Item>In at least one group</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false" />
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Grouping1</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Grouping1</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values should be">
+            <Value>0</Value>
+            <Values>
+              <Item>Valid</Item>
+              <Item>Greater than</Item>
+              <Item>Greater or equal</Item>
+              <Item>Less than</Item>
+              <Item>Less or equal</Item>
+              <Item>Between</Item>
+              <Item>Outside</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false" />
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical row</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>5</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix6</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>448</Y>
+      <Id>6</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Replace missing values from normal distribution</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>486</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Width">
+            <Value>0.3</Value>
+          </DoubleParamWf>
+          <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Down shift">
+            <Value>1.8</Value>
+          </DoubleParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>1</Value>
+            <Values>
+              <Item>Total matrix</Item>
+              <Item>Separately for each column</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+              <Item>6</Item>
+              <Item>7</Item>
+              <Item>8</Item>
+              <Item>9</Item>
+              <Item>10</Item>
+              <Item>11</Item>
+              <Item>12</Item>
+              <Item>13</Item>
+              <Item>14</Item>
+              <Item>15</Item>
+              <Item>16</Item>
+              <Item>17</Item>
+              <Item>18</Item>
+              <Item>19</Item>
+              <Item>20</Item>
+              <Item>21</Item>
+              <Item>22</Item>
+              <Item>23</Item>
+              <Item>24</Item>
+              <Item>25</Item>
+              <Item>26</Item>
+              <Item>27</Item>
+              <Item>28</Item>
+              <Item>29</Item>
+              <Item>30</Item>
+              <Item>31</Item>
+              <Item>32</Item>
+              <Item>33</Item>
+              <Item>34</Item>
+            </Value>
+            <Values>
+              <Item>[1] Group01_Condition01_Set01_9.raw.PTM.Quantity</Item>
+              <Item>[2] Group01_Condition01_Set02_2.raw.PTM.Quantity</Item>
+              <Item>[3] Group01_Condition01_Set02_7.raw.PTM.Quantity</Item>
+              <Item>[4] Group01_Condition01_Set02_8.raw.PTM.Quantity</Item>
+              <Item>[5] Group01_Condition02_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[6] Group01_Condition02_Set01_7.raw.PTM.Quantity</Item>
+              <Item>[7] Group01_Condition02_Set02_1.raw.PTM.Quantity</Item>
+              <Item>[8] Group01_Condition02_Set02_3.raw.PTM.Quantity</Item>
+              <Item>[9] Group01_Condition03_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[10] Group01_Condition03_Set02_3.raw.PTM.Quantity</Item>
+              <Item>[11] Group01_Condition03_Set02_4.raw.PTM.Quantity</Item>
+              <Item>[12] Group01_Condition03_Set02_5.raw.PTM.Quantity</Item>
+              <Item>[13] Group02_Condition01_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[14] Group02_Condition01_Set01_6.raw.PTM.Quantity</Item>
+              <Item>[15] Group02_Condition01_Set01_7.raw.PTM.Quantity</Item>
+              <Item>[16] Group02_Condition01_Set01_8.raw.PTM.Quantity</Item>
+              <Item>[17] Group02_Condition03_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[18] Group02_Condition03_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[19] Group02_Condition03_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[20] Group03_Condition01_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[21] Group03_Condition01_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[22] Group03_Condition01_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[23] Group03_Condition01_Set01_4.raw.PTM.Quantity</Item>
+              <Item>[24] Group03_Condition03_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[25] Group03_Condition03_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[26] Group03_Condition03_Set01_4.raw.PTM.Quantity</Item>
+              <Item>[27] Group03_Condition03_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[28] Group04_Condition01_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[29] Group04_Condition01_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[30] Group04_Condition01_Set01_3.raw.PTM.Quantity</Item>
+              <Item>[31] Group04_Condition01_Set01_4.raw.PTM.Quantity</Item>
+              <Item>[32] Group04_Condition01_Set01_5.raw.PTM.Quantity</Item>
+              <Item>[33] Group04_Condition03_Set01_1.raw.PTM.Quantity</Item>
+              <Item>[34] Group04_Condition03_Set01_2.raw.PTM.Quantity</Item>
+              <Item>[35] Group04_Condition03_Set01_3.raw.PTM.Quantity</Item>
+              <Item>PTM.SiteLocation</Item>
+              <Item>[1] Group01_Condition01_Set01_9.raw.PTM.SiteProbability</Item>
+              <Item>[2] Group01_Condition01_Set02_2.raw.PTM.SiteProbability</Item>
+              <Item>[3] Group01_Condition01_Set02_7.raw.PTM.SiteProbability</Item>
+              <Item>[4] Group01_Condition01_Set02_8.raw.PTM.SiteProbability</Item>
+              <Item>[5] Group01_Condition02_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[6] Group01_Condition02_Set01_7.raw.PTM.SiteProbability</Item>
+              <Item>[7] Group01_Condition02_Set02_1.raw.PTM.SiteProbability</Item>
+              <Item>[8] Group01_Condition02_Set02_3.raw.PTM.SiteProbability</Item>
+              <Item>[9] Group01_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[10] Group01_Condition03_Set02_3.raw.PTM.SiteProbability</Item>
+              <Item>[11] Group01_Condition03_Set02_4.raw.PTM.SiteProbability</Item>
+              <Item>[12] Group01_Condition03_Set02_5.raw.PTM.SiteProbability</Item>
+              <Item>[13] Group02_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[14] Group02_Condition01_Set01_6.raw.PTM.SiteProbability</Item>
+              <Item>[15] Group02_Condition01_Set01_7.raw.PTM.SiteProbability</Item>
+              <Item>[16] Group02_Condition01_Set01_8.raw.PTM.SiteProbability</Item>
+              <Item>[17] Group02_Condition03_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[18] Group02_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[19] Group02_Condition03_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[20] Group03_Condition01_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[21] Group03_Condition01_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[22] Group03_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[23] Group03_Condition01_Set01_4.raw.PTM.SiteProbability</Item>
+              <Item>[24] Group03_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[25] Group03_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[26] Group03_Condition03_Set01_4.raw.PTM.SiteProbability</Item>
+              <Item>[27] Group03_Condition03_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[28] Group04_Condition01_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[29] Group04_Condition01_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[30] Group04_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+              <Item>[31] Group04_Condition01_Set01_4.raw.PTM.SiteProbability</Item>
+              <Item>[32] Group04_Condition01_Set01_5.raw.PTM.SiteProbability</Item>
+              <Item>[33] Group04_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+              <Item>[34] Group04_Condition03_Set01_2.raw.PTM.SiteProbability</Item>
+              <Item>[35] Group04_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>6</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix7</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>524</Y>
+      <Id>7</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+      <Analyses>
+        <AnalysisInfoXml>
+          <Name>Principal component analysis</Name>
+          <Type>0</Type>
+          <Parameters>
+            <ParameterGroup Name="" CollapsedDefault="false">
+              <BoolWithSubParams Type="MqApi.Param.BoolWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Category enrichment in components">
+                <Value>false</Value>
+                <SubParamsFalse>
+                  <Parameters />
+                </SubParamsFalse>
+                <SubParamsTrue>
+                  <Parameters>
+                    <ParameterGroup Name="" CollapsedDefault="false">
+                      <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Number of components">
+                        <Value>5</Value>
+                      </IntParam>
+                      <SingleChoiceWithSubParams Type="MqApi.Param.SingleChoiceWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Cutoff method">
+                        <Value>1</Value>
+                        <Values>
+                          <Item>p-value</Item>
+                          <Item>Benjamini-Hochberg</Item>
+                        </Values>
+                        <SubParams>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="p-value threshold">
+                                <Value>0.05</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Benjamini-Hochberg FDR">
+                                <Value>0.05</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                        </SubParams>
+                      </SingleChoiceWithSubParams>
+                      <SingleChoiceParam Type="MqApi.Param.SingleChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Relative enrichment">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>&lt;None&gt;</Item>
+                          <Item>PG.Genes</Item>
+                          <Item>PG.ProteinDescriptions</Item>
+                          <Item>PG.UniProtIds</Item>
+                          <Item>PTM.ProteinId</Item>
+                          <Item>PTM.FlankingRegion</Item>
+                          <Item>PTM.CollapseKey</Item>
+                          <Item>ENSG</Item>
+                          <Item>ENSP</Item>
+                          <Item>ENST</Item>
+                          <Item>Isoform ID</Item>
+                          <Item>Flybase</Item>
+                          <Item>Gene name</Item>
+                          <Item>MGI</Item>
+                          <Item>PDB</Item>
+                          <Item>UniProt names</Item>
+                          <Item>WormBase</Item>
+                          <Item>EC</Item>
+                          <Item>eggNOG</Item>
+                        </Values>
+                      </SingleChoiceParam>
+                    </ParameterGroup>
+                  </Parameters>
+                </SubParamsTrue>
+              </BoolWithSubParams>
+            </ParameterGroup>
+          </Parameters>
+        </AnalysisInfoXml>
+        <AnalysisInfoXml>
+          <Name>Histogram</Name>
+          <Type>0</Type>
+          <Parameters>
+            <ParameterGroup Name="" CollapsedDefault="false">
+              <MultiChoiceParam Type="MqApi.Param.MultiChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+                <Value>
+                  <Item>0</Item>
+                  <Item>1</Item>
+                  <Item>2</Item>
+                  <Item>3</Item>
+                  <Item>4</Item>
+                  <Item>5</Item>
+                  <Item>6</Item>
+                  <Item>7</Item>
+                  <Item>8</Item>
+                  <Item>9</Item>
+                  <Item>10</Item>
+                  <Item>11</Item>
+                  <Item>12</Item>
+                  <Item>13</Item>
+                  <Item>14</Item>
+                  <Item>15</Item>
+                  <Item>16</Item>
+                  <Item>17</Item>
+                  <Item>18</Item>
+                  <Item>19</Item>
+                  <Item>20</Item>
+                  <Item>21</Item>
+                  <Item>22</Item>
+                  <Item>23</Item>
+                  <Item>24</Item>
+                  <Item>25</Item>
+                  <Item>26</Item>
+                  <Item>27</Item>
+                  <Item>28</Item>
+                  <Item>29</Item>
+                  <Item>30</Item>
+                  <Item>31</Item>
+                  <Item>32</Item>
+                  <Item>33</Item>
+                  <Item>34</Item>
+                </Value>
+                <Values>
+                  <Item>[1] Group01_Condition01_Set01_9.raw.PTM.Quantity</Item>
+                  <Item>[2] Group01_Condition01_Set02_2.raw.PTM.Quantity</Item>
+                  <Item>[3] Group01_Condition01_Set02_7.raw.PTM.Quantity</Item>
+                  <Item>[4] Group01_Condition01_Set02_8.raw.PTM.Quantity</Item>
+                  <Item>[5] Group01_Condition02_Set01_5.raw.PTM.Quantity</Item>
+                  <Item>[6] Group01_Condition02_Set01_7.raw.PTM.Quantity</Item>
+                  <Item>[7] Group01_Condition02_Set02_1.raw.PTM.Quantity</Item>
+                  <Item>[8] Group01_Condition02_Set02_3.raw.PTM.Quantity</Item>
+                  <Item>[9] Group01_Condition03_Set01_1.raw.PTM.Quantity</Item>
+                  <Item>[10] Group01_Condition03_Set02_3.raw.PTM.Quantity</Item>
+                  <Item>[11] Group01_Condition03_Set02_4.raw.PTM.Quantity</Item>
+                  <Item>[12] Group01_Condition03_Set02_5.raw.PTM.Quantity</Item>
+                  <Item>[13] Group02_Condition01_Set01_3.raw.PTM.Quantity</Item>
+                  <Item>[14] Group02_Condition01_Set01_6.raw.PTM.Quantity</Item>
+                  <Item>[15] Group02_Condition01_Set01_7.raw.PTM.Quantity</Item>
+                  <Item>[16] Group02_Condition01_Set01_8.raw.PTM.Quantity</Item>
+                  <Item>[17] Group02_Condition03_Set01_2.raw.PTM.Quantity</Item>
+                  <Item>[18] Group02_Condition03_Set01_3.raw.PTM.Quantity</Item>
+                  <Item>[19] Group02_Condition03_Set01_5.raw.PTM.Quantity</Item>
+                  <Item>[20] Group03_Condition01_Set01_1.raw.PTM.Quantity</Item>
+                  <Item>[21] Group03_Condition01_Set01_2.raw.PTM.Quantity</Item>
+                  <Item>[22] Group03_Condition01_Set01_3.raw.PTM.Quantity</Item>
+                  <Item>[23] Group03_Condition01_Set01_4.raw.PTM.Quantity</Item>
+                  <Item>[24] Group03_Condition03_Set01_1.raw.PTM.Quantity</Item>
+                  <Item>[25] Group03_Condition03_Set01_3.raw.PTM.Quantity</Item>
+                  <Item>[26] Group03_Condition03_Set01_4.raw.PTM.Quantity</Item>
+                  <Item>[27] Group03_Condition03_Set01_5.raw.PTM.Quantity</Item>
+                  <Item>[28] Group04_Condition01_Set01_1.raw.PTM.Quantity</Item>
+                  <Item>[29] Group04_Condition01_Set01_2.raw.PTM.Quantity</Item>
+                  <Item>[30] Group04_Condition01_Set01_3.raw.PTM.Quantity</Item>
+                  <Item>[31] Group04_Condition01_Set01_4.raw.PTM.Quantity</Item>
+                  <Item>[32] Group04_Condition01_Set01_5.raw.PTM.Quantity</Item>
+                  <Item>[33] Group04_Condition03_Set01_1.raw.PTM.Quantity</Item>
+                  <Item>[34] Group04_Condition03_Set01_2.raw.PTM.Quantity</Item>
+                  <Item>[35] Group04_Condition03_Set01_3.raw.PTM.Quantity</Item>
+                  <Item>PTM.SiteLocation</Item>
+                  <Item>[1] Group01_Condition01_Set01_9.raw.PTM.SiteProbability</Item>
+                  <Item>[2] Group01_Condition01_Set02_2.raw.PTM.SiteProbability</Item>
+                  <Item>[3] Group01_Condition01_Set02_7.raw.PTM.SiteProbability</Item>
+                  <Item>[4] Group01_Condition01_Set02_8.raw.PTM.SiteProbability</Item>
+                  <Item>[5] Group01_Condition02_Set01_5.raw.PTM.SiteProbability</Item>
+                  <Item>[6] Group01_Condition02_Set01_7.raw.PTM.SiteProbability</Item>
+                  <Item>[7] Group01_Condition02_Set02_1.raw.PTM.SiteProbability</Item>
+                  <Item>[8] Group01_Condition02_Set02_3.raw.PTM.SiteProbability</Item>
+                  <Item>[9] Group01_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+                  <Item>[10] Group01_Condition03_Set02_3.raw.PTM.SiteProbability</Item>
+                  <Item>[11] Group01_Condition03_Set02_4.raw.PTM.SiteProbability</Item>
+                  <Item>[12] Group01_Condition03_Set02_5.raw.PTM.SiteProbability</Item>
+                  <Item>[13] Group02_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+                  <Item>[14] Group02_Condition01_Set01_6.raw.PTM.SiteProbability</Item>
+                  <Item>[15] Group02_Condition01_Set01_7.raw.PTM.SiteProbability</Item>
+                  <Item>[16] Group02_Condition01_Set01_8.raw.PTM.SiteProbability</Item>
+                  <Item>[17] Group02_Condition03_Set01_2.raw.PTM.SiteProbability</Item>
+                  <Item>[18] Group02_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+                  <Item>[19] Group02_Condition03_Set01_5.raw.PTM.SiteProbability</Item>
+                  <Item>[20] Group03_Condition01_Set01_1.raw.PTM.SiteProbability</Item>
+                  <Item>[21] Group03_Condition01_Set01_2.raw.PTM.SiteProbability</Item>
+                  <Item>[22] Group03_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+                  <Item>[23] Group03_Condition01_Set01_4.raw.PTM.SiteProbability</Item>
+                  <Item>[24] Group03_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+                  <Item>[25] Group03_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+                  <Item>[26] Group03_Condition03_Set01_4.raw.PTM.SiteProbability</Item>
+                  <Item>[27] Group03_Condition03_Set01_5.raw.PTM.SiteProbability</Item>
+                  <Item>[28] Group04_Condition01_Set01_1.raw.PTM.SiteProbability</Item>
+                  <Item>[29] Group04_Condition01_Set01_2.raw.PTM.SiteProbability</Item>
+                  <Item>[30] Group04_Condition01_Set01_3.raw.PTM.SiteProbability</Item>
+                  <Item>[31] Group04_Condition01_Set01_4.raw.PTM.SiteProbability</Item>
+                  <Item>[32] Group04_Condition01_Set01_5.raw.PTM.SiteProbability</Item>
+                  <Item>[33] Group04_Condition03_Set01_1.raw.PTM.SiteProbability</Item>
+                  <Item>[34] Group04_Condition03_Set01_2.raw.PTM.SiteProbability</Item>
+                  <Item>[35] Group04_Condition03_Set01_3.raw.PTM.SiteProbability</Item>
+                  <Item>Number Of Imputations</Item>
+                </Values>
+              </MultiChoiceParam>
+            </ParameterGroup>
+          </Parameters>
+        </AnalysisInfoXml>
+      </Analyses>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Two-sample tests</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>562</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+            <Value>0</Value>
+            <Values>
+              <Item>Grouping1</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="First group (right)" Repeats="true">
+                    <Value>
+                      <Item>0</Item>
+                      <Item>3</Item>
+                      <Item>6</Item>
+                      <Item>2</Item>
+                      <Item>4</Item>
+                      <Item>6</Item>
+                    </Value>
+                    <Values>
+                      <Item>grp1_cond1</Item>
+                      <Item>grp1_cond2</Item>
+                      <Item>grp1_cond3</Item>
+                      <Item>grp2_cond1</Item>
+                      <Item>grp2_cond3</Item>
+                      <Item>grp3_cond1</Item>
+                      <Item>grp3_cond3</Item>
+                      <Item>grp4_cond1</Item>
+                      <Item>grp4_cond3</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Second groups mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Specify individual groups</Item>
+                      <Item>Single control group</Item>
+                      <Item>Complement</Item>
+                    </Values>
+                    <SubParams>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Second group (left)" Repeats="true">
+                            <Value>
+                              <Item>7</Item>
+                              <Item>7</Item>
+                              <Item>7</Item>
+                              <Item>8</Item>
+                              <Item>8</Item>
+                              <Item>8</Item>
+                            </Value>
+                            <Values>
+                              <Item>grp1_cond1</Item>
+                              <Item>grp1_cond2</Item>
+                              <Item>grp1_cond3</Item>
+                              <Item>grp2_cond1</Item>
+                              <Item>grp2_cond3</Item>
+                              <Item>grp3_cond1</Item>
+                              <Item>grp3_cond3</Item>
+                              <Item>grp4_cond1</Item>
+                              <Item>grp4_cond3</Item>
+                            </Values>
+                          </MultiChoiceParamWf>
+                          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Paired">
+                            <Value>false</Value>
+                          </BoolParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Second group (left)">
+                            <Value>1</Value>
+                            <Values>
+                              <Item>grp1_cond1</Item>
+                              <Item>grp1_cond2</Item>
+                              <Item>grp1_cond3</Item>
+                              <Item>grp2_cond1</Item>
+                              <Item>grp2_cond3</Item>
+                              <Item>grp3_cond1</Item>
+                              <Item>grp3_cond3</Item>
+                              <Item>grp4_cond1</Item>
+                              <Item>grp4_cond3</Item>
+                            </Values>
+                          </SingleChoiceParamWf>
+                          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Paired">
+                            <Value>false</Value>
+                          </BoolParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters />
+                    </SubParams>
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Test">
+            <Value>0</Value>
+            <Values>
+              <Item>Student's T-test</Item>
+              <Item>Welch's T-test</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="S0">
+                    <Value>0.1</Value>
+                  </DoubleParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Side">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Both</Item>
+                      <Item>Right</Item>
+                      <Item>Left</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="S0">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Side">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Both</Item>
+                      <Item>Right</Item>
+                      <Item>Left</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Valid value filter">
+            <Value>true</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number of valid values">
+                    <Value>1</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>In total</Item>
+                      <Item>In both groups</Item>
+                      <Item>In at least one group</Item>
+                      <Item>In the first group</Item>
+                      <Item>In the second group</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage of valid values">
+                    <Value>0</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>In total</Item>
+                      <Item>In both groups</Item>
+                      <Item>In at least one group</Item>
+                      <Item>In the first group</Item>
+                      <Item>In the second group</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Use for truncation">
+            <Value>2</Value>
+            <Values>
+              <Item>p-value</Item>
+              <Item>Benjamini-Hochberg FDR</Item>
+              <Item>Permutation-based FDR</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Threshold p-value">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="FDR">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Report q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="FDR">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Report q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Number of randomizations">
+                    <Value>250</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Preserve grouping in randomizations">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>&lt;None&gt;</Item>
+                      <Item>Grouping1</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Calculate combined score">
+            <Value>false</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Product</Item>
+                      <Item>Best</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Combined q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="-Log10 p-value">
+            <Value>true</Value>
+          </BoolParamWf>
+          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Suffix">
+            <Value></Value>
+          </StringParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>7</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix8</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>600</Y>
+      <Id>8</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix9</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>140</X>
+      <Y>600</Y>
+      <Id>9</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+  </Nodes>
+  <Edges>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>1</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+  </Edges>
+  <EdgeFromNode>
+    <int>0</int>
+    <int>1</int>
+    <int>2</int>
+    <int>3</int>
+    <int>4</int>
+    <int>5</int>
+    <int>6</int>
+    <int>7</int>
+    <int>8</int>
+    <int>9</int>
+    <int>10</int>
+    <int>11</int>
+    <int>12</int>
+    <int>13</int>
+    <int>14</int>
+    <int>14</int>
+  </EdgeFromNode>
+  <EdgeToNode>
+    <int>1</int>
+    <int>2</int>
+    <int>3</int>
+    <int>4</int>
+    <int>5</int>
+    <int>6</int>
+    <int>7</int>
+    <int>8</int>
+    <int>9</int>
+    <int>10</int>
+    <int>11</int>
+    <int>12</int>
+    <int>13</int>
+    <int>14</int>
+    <int>15</int>
+    <int>16</int>
+  </EdgeToNode>
+  <NodesInputEdges>
+    <ArrayOfInt />
+    <ArrayOfInt>
+      <int>0</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>1</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>2</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>3</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>4</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>5</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>6</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>7</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>8</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>9</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>10</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>11</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>12</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>13</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>14</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>15</int>
+    </ArrayOfInt>
+  </NodesInputEdges>
+  <NodesOutputEdges>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>0</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>1</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>2</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>3</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>4</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>5</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>6</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>7</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>8</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>9</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>10</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>11</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>12</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>13</int>
+      </ArrayOfInt>
+      <ArrayOfInt />
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>14</int>
+      </ArrayOfInt>
+      <ArrayOfInt>
+        <int>15</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+  </NodesOutputEdges>
+  <Width>340</Width>
+  <Height>719</Height>
+  <Serial>9</Serial>
+  <Version>3.0.1.0</Version>
+  <Keys>
+    <int>1</int>
+    <int>2</int>
+    <int>3</int>
+    <int>4</int>
+    <int>5</int>
+    <int>6</int>
+    <int>7</int>
+    <int>9</int>
+    <int>8</int>
+  </Keys>
+  <Values>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+  </Values>
+  <LegendColors />
+  <LegendTexts />
+  <ShowLegend>true</ShowLegend>
+  <LegendTitle>Legend</LegendTitle>
+  <ColorActivityNodes>true</ColorActivityNodes>
+</WorkflowDataXml>

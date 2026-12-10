@@ -1,0 +1,3 @@
+interface:
+  display_name: "Perseus UniProt Annotation"
+  short_description: "Find and prepare UniProt annotations for Perseus"

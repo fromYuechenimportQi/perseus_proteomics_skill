@@ -1,0 +1,3083 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WorkflowDataXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Nodes>
+    <WorkflowNodeXml>
+      <TypeName>LoadNode</TypeName>
+      <Name>Generic matrix upload</Name>
+      <FillColor>-32</FillColor>
+      <LineColor>-10496</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>30</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <PerseusLoadMatrixParamWf Type="BaseLib.Param.PerseusLoadMatrixParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="File">
+            <Value>PATH_TO_INPUT/Phospho (STY)Sites.txt
+Proteins;Positions within proteins;Leading proteins;Protein;Protein names;Gene names;Fasta headers;Localization prob;Score diff;PEP;Score;Delta score;Score for localization;Localization prob Group01_1;Score diff Group01_1;PEP Group01_1;Score Group01_1;Localization prob Group01_2;Score diff Group01_2;PEP Group01_2;Score Group01_2;Localization prob Group01_3;Score diff Group01_3;PEP Group01_3;Score Group01_3;Localization prob Group01_4;Score diff Group01_4;PEP Group01_4;Score Group01_4;Localization prob Group02_1;Score diff Group02_1;PEP Group02_1;Score Group02_1;Localization prob Group02_2;Score diff Group02_2;PEP Group02_2;Score Group02_2;Localization prob Group02_3;Score diff Group02_3;PEP Group02_3;Score Group02_3;Localization prob Group02_4;Score diff Group02_4;PEP Group02_4;Score Group02_4;Localization prob Group03_1;Score diff Group03_1;PEP Group03_1;Score Group03_1;Localization prob Group03_2;Score diff Group03_2;PEP Group03_2;Score Group03_2;Localization prob Group03_3;Score diff Group03_3;PEP Group03_3;Score Group03_3;Localization prob Group03_4;Score diff Group03_4;PEP Group03_4;Score Group03_4;Localization prob Group04_1;Score diff Group04_1;PEP Group04_1;Score Group04_1;Localization prob Group04_2;Score diff Group04_2;PEP Group04_2;Score Group04_2;Localization prob Group04_3;Score diff Group04_3;PEP Group04_3;Score Group04_3;Localization prob Group04_4;Score diff Group04_4;PEP Group04_4;Score Group04_4;Localization prob Group05_1;Score diff Group05_1;PEP Group05_1;Score Group05_1;Localization prob Group05_2;Score diff Group05_2;PEP Group05_2;Score Group05_2;Localization prob Group05_3;Score diff Group05_3;PEP Group05_3;Score Group05_3;Localization prob Group05_4;Score diff Group05_4;PEP Group05_4;Score Group05_4;Localization prob Group06_1;Score diff Group06_1;PEP Group06_1;Score Group06_1;Localization prob Group06_2;Score diff Group06_2;PEP Group06_2;Score Group06_2;Localization prob Group06_3;Score diff Group06_3;PEP Group06_3;Score Group06_3;Localization prob Group06_4;Score diff Group06_4;PEP Group06_4;Score Group06_4;Localization prob Group07_1;Score diff Group07_1;PEP Group07_1;Score Group07_1;Localization prob Group07_2;Score diff Group07_2;PEP Group07_2;Score Group07_2;Localization prob Group07_3;Score diff Group07_3;PEP Group07_3;Score Group07_3;Localization prob Group07_4;Score diff Group07_4;PEP Group07_4;Score Group07_4;Localization prob Group08_1;Score diff Group08_1;PEP Group08_1;Score Group08_1;Localization prob Group08_2;Score diff Group08_2;PEP Group08_2;Score Group08_2;Localization prob Group08_3;Score diff Group08_3;PEP Group08_3;Score Group08_3;Localization prob Group08_4;Score diff Group08_4;PEP Group08_4;Score Group08_4;Localization prob Group09_1;Score diff Group09_1;PEP Group09_1;Score Group09_1;Localization prob Group09_2;Score diff Group09_2;PEP Group09_2;Score Group09_2;Localization prob Group09_3;Score diff Group09_3;PEP Group09_3;Score Group09_3;Localization prob Group09_4;Score diff Group09_4;PEP Group09_4;Score Group09_4;Localization prob Group10_1;Score diff Group10_1;PEP Group10_1;Score Group10_1;Localization prob Group10_2;Score diff Group10_2;PEP Group10_2;Score Group10_2;Localization prob Group10_3;Score diff Group10_3;PEP Group10_3;Score Group10_3;Localization prob Group10_4;Score diff Group10_4;PEP Group10_4;Score Group10_4;Localization prob Group11_1;Score diff Group11_1;PEP Group11_1;Score Group11_1;Localization prob Group11_2;Score diff Group11_2;PEP Group11_2;Score Group11_2;Localization prob Group11_3;Score diff Group11_3;PEP Group11_3;Score Group11_3;Localization prob Group11_4;Score diff Group11_4;PEP Group11_4;Score Group11_4;Localization prob Group12_1;Score diff Group12_1;PEP Group12_1;Score Group12_1;Localization prob Group12_2;Score diff Group12_2;PEP Group12_2;Score Group12_2;Localization prob Group12_3;Score diff Group12_3;PEP Group12_3;Score Group12_3;Localization prob Group12_4;Score diff Group12_4;PEP Group12_4;Score Group12_4;Localization prob Group13_1;Score diff Group13_1;PEP Group13_1;Score Group13_1;Localization prob Group13_2;Score diff Group13_2;PEP Group13_2;Score Group13_2;Localization prob Group13_3;Score diff Group13_3;PEP Group13_3;Score Group13_3;Localization prob Group13_4;Score diff Group13_4;PEP Group13_4;Score Group13_4;Localization prob Group14_1;Score diff Group14_1;PEP Group14_1;Score Group14_1;Localization prob Group14_2;Score diff Group14_2;PEP Group14_2;Score Group14_2;Localization prob Group14_3;Score diff Group14_3;PEP Group14_3;Score Group14_3;Localization prob Group14_4;Score diff Group14_4;PEP Group14_4;Score Group14_4;Localization prob Group15_1;Score diff Group15_1;PEP Group15_1;Score Group15_1;Localization prob Group15_2;Score diff Group15_2;PEP Group15_2;Score Group15_2;Localization prob Group15_3;Score diff Group15_3;PEP Group15_3;Score Group15_3;Localization prob Group15_4;Score diff Group15_4;PEP Group15_4;Score Group15_4;Localization prob Group16_1;Score diff Group16_1;PEP Group16_1;Score Group16_1;Localization prob Group16_2;Score diff Group16_2;PEP Group16_2;Score Group16_2;Localization prob Group16_3;Score diff Group16_3;PEP Group16_3;Score Group16_3;Localization prob Group16_4;Score diff Group16_4;PEP Group16_4;Score Group16_4;Localization prob Group17_1;Score diff Group17_1;PEP Group17_1;Score Group17_1;Localization prob Group17_2;Score diff Group17_2;PEP Group17_2;Score Group17_2;Localization prob Group17_3;Score diff Group17_3;PEP Group17_3;Score Group17_3;Localization prob Group17_4;Score diff Group17_4;PEP Group17_4;Score Group17_4;Diagnostic peak;Number of Phospho (STY);Amino acid;Sequence window;Modification window;Peptide window coverage;Phospho (STY) Probabilities;Phospho (STY) Score diffs;Position in peptide;Charge;Mass error [ppm];Identification type Group01_1;Identification type Group01_2;Identification type Group01_3;Identification type Group01_4;Identification type Group02_1;Identification type Group02_2;Identification type Group02_3;Identification type Group02_4;Identification type Group03_1;Identification type Group03_2;Identification type Group03_3;Identification type Group03_4;Identification type Group04_1;Identification type Group04_2;Identification type Group04_3;Identification type Group04_4;Identification type Group05_1;Identification type Group05_2;Identification type Group05_3;Identification type Group05_4;Identification type Group06_1;Identification type Group06_2;Identification type Group06_3;Identification type Group06_4;Identification type Group07_1;Identification type Group07_2;Identification type Group07_3;Identification type Group07_4;Identification type Group08_1;Identification type Group08_2;Identification type Group08_3;Identification type Group08_4;Identification type Group09_1;Identification type Group09_2;Identification type Group09_3;Identification type Group09_4;Identification type Group10_1;Identification type Group10_2;Identification type Group10_3;Identification type Group10_4;Identification type Group11_1;Identification type Group11_2;Identification type Group11_3;Identification type Group11_4;Identification type Group12_1;Identification type Group12_2;Identification type Group12_3;Identification type Group12_4;Identification type Group13_1;Identification type Group13_2;Identification type Group13_3;Identification type Group13_4;Identification type Group14_1;Identification type Group14_2;Identification type Group14_3;Identification type Group14_4;Identification type Group15_1;Identification type Group15_2;Identification type Group15_3;Identification type Group15_4;Identification type Group16_1;Identification type Group16_2;Identification type Group16_3;Identification type Group16_4;Identification type Group17_1;Identification type Group17_2;Identification type Group17_3;Identification type Group17_4;Intensity;Intensity___1;Intensity___2;Intensity___3;Ratio mod/base;Intensity Group01_1;Intensity Group01_2;Intensity Group01_3;Intensity Group01_4;Intensity Group02_1;Intensity Group02_2;Intensity Group02_3;Intensity Group02_4;Intensity Group03_1;Intensity Group03_2;Intensity Group03_3;Intensity Group03_4;Intensity Group04_1;Intensity Group04_2;Intensity Group04_3;Intensity Group04_4;Intensity Group05_1;Intensity Group05_2;Intensity Group05_3;Intensity Group05_4;Intensity Group06_1;Intensity Group06_2;Intensity Group06_3;Intensity Group06_4;Intensity Group07_1;Intensity Group07_2;Intensity Group07_3;Intensity Group07_4;Intensity Group08_1;Intensity Group08_2;Intensity Group08_3;Intensity Group08_4;Intensity Group09_1;Intensity Group09_2;Intensity Group09_3;Intensity Group09_4;Intensity Group10_1;Intensity Group10_2;Intensity Group10_3;Intensity Group10_4;Intensity Group11_1;Intensity Group11_2;Intensity Group11_3;Intensity Group11_4;Intensity Group12_1;Intensity Group12_2;Intensity Group12_3;Intensity Group12_4;Intensity Group13_1;Intensity Group13_2;Intensity Group13_3;Intensity Group13_4;Intensity Group14_1;Intensity Group14_2;Intensity Group14_3;Intensity Group14_4;Intensity Group15_1;Intensity Group15_2;Intensity Group15_3;Intensity Group15_4;Intensity Group16_1;Intensity Group16_2;Intensity Group16_3;Intensity Group16_4;Intensity Group17_1;Intensity Group17_2;Intensity Group17_3;Intensity Group17_4;Ratio mod/base Group01_1;Ratio mod/base Group01_2;Ratio mod/base Group01_3;Ratio mod/base Group01_4;Ratio mod/base Group02_1;Ratio mod/base Group02_2;Ratio mod/base Group02_3;Ratio mod/base Group02_4;Ratio mod/base Group03_1;Ratio mod/base Group03_2;Ratio mod/base Group03_3;Ratio mod/base Group03_4;Ratio mod/base Group04_1;Ratio mod/base Group04_2;Ratio mod/base Group04_3;Ratio mod/base Group04_4;Ratio mod/base Group05_1;Ratio mod/base Group05_2;Ratio mod/base Group05_3;Ratio mod/base Group05_4;Ratio mod/base Group06_1;Ratio mod/base Group06_2;Ratio mod/base Group06_3;Ratio mod/base Group06_4;Ratio mod/base Group07_1;Ratio mod/base Group07_2;Ratio mod/base Group07_3;Ratio mod/base Group07_4;Ratio mod/base Group08_1;Ratio mod/base Group08_2;Ratio mod/base Group08_3;Ratio mod/base Group08_4;Ratio mod/base Group09_1;Ratio mod/base Group09_2;Ratio mod/base Group09_3;Ratio mod/base Group09_4;Ratio mod/base Group10_1;Ratio mod/base Group10_2;Ratio mod/base Group10_3;Ratio mod/base Group10_4;Ratio mod/base Group11_1;Ratio mod/base Group11_2;Ratio mod/base Group11_3;Ratio mod/base Group11_4;Ratio mod/base Group12_1;Ratio mod/base Group12_2;Ratio mod/base Group12_3;Ratio mod/base Group12_4;Ratio mod/base Group13_1;Ratio mod/base Group13_2;Ratio mod/base Group13_3;Ratio mod/base Group13_4;Ratio mod/base Group14_1;Ratio mod/base Group14_2;Ratio mod/base Group14_3;Ratio mod/base Group14_4;Ratio mod/base Group15_1;Ratio mod/base Group15_2;Ratio mod/base Group15_3;Ratio mod/base Group15_4;Ratio mod/base Group16_1;Ratio mod/base Group16_2;Ratio mod/base Group16_3;Ratio mod/base Group16_4;Ratio mod/base Group17_1;Ratio mod/base Group17_2;Ratio mod/base Group17_3;Ratio mod/base Group17_4;Intensity Group01_1___1;Intensity Group01_1___2;Intensity Group01_1___3;Intensity Group01_2___1;Intensity Group01_2___2;Intensity Group01_2___3;Intensity Group01_3___1;Intensity Group01_3___2;Intensity Group01_3___3;Intensity Group01_4___1;Intensity Group01_4___2;Intensity Group01_4___3;Intensity Group02_1___1;Intensity Group02_1___2;Intensity Group02_1___3;Intensity Group02_2___1;Intensity Group02_2___2;Intensity Group02_2___3;Intensity Group02_3___1;Intensity Group02_3___2;Intensity Group02_3___3;Intensity Group02_4___1;Intensity Group02_4___2;Intensity Group02_4___3;Intensity Group03_1___1;Intensity Group03_1___2;Intensity Group03_1___3;Intensity Group03_2___1;Intensity Group03_2___2;Intensity Group03_2___3;Intensity Group03_3___1;Intensity Group03_3___2;Intensity Group03_3___3;Intensity Group03_4___1;Intensity Group03_4___2;Intensity Group03_4___3;Intensity Group04_1___1;Intensity Group04_1___2;Intensity Group04_1___3;Intensity Group04_2___1;Intensity Group04_2___2;Intensity Group04_2___3;Intensity Group04_3___1;Intensity Group04_3___2;Intensity Group04_3___3;Intensity Group04_4___1;Intensity Group04_4___2;Intensity Group04_4___3;Intensity Group05_1___1;Intensity Group05_1___2;Intensity Group05_1___3;Intensity Group05_2___1;Intensity Group05_2___2;Intensity Group05_2___3;Intensity Group05_3___1;Intensity Group05_3___2;Intensity Group05_3___3;Intensity Group05_4___1;Intensity Group05_4___2;Intensity Group05_4___3;Intensity Group06_1___1;Intensity Group06_1___2;Intensity Group06_1___3;Intensity Group06_2___1;Intensity Group06_2___2;Intensity Group06_2___3;Intensity Group06_3___1;Intensity Group06_3___2;Intensity Group06_3___3;Intensity Group06_4___1;Intensity Group06_4___2;Intensity Group06_4___3;Intensity Group07_1___1;Intensity Group07_1___2;Intensity Group07_1___3;Intensity Group07_2___1;Intensity Group07_2___2;Intensity Group07_2___3;Intensity Group07_3___1;Intensity Group07_3___2;Intensity Group07_3___3;Intensity Group07_4___1;Intensity Group07_4___2;Intensity Group07_4___3;Intensity Group08_1___1;Intensity Group08_1___2;Intensity Group08_1___3;Intensity Group08_2___1;Intensity Group08_2___2;Intensity Group08_2___3;Intensity Group08_3___1;Intensity Group08_3___2;Intensity Group08_3___3;Intensity Group08_4___1;Intensity Group08_4___2;Intensity Group08_4___3;Intensity Group09_1___1;Intensity Group09_1___2;Intensity Group09_1___3;Intensity Group09_2___1;Intensity Group09_2___2;Intensity Group09_2___3;Intensity Group09_3___1;Intensity Group09_3___2;Intensity Group09_3___3;Intensity Group09_4___1;Intensity Group09_4___2;Intensity Group09_4___3;Intensity Group10_1___1;Intensity Group10_1___2;Intensity Group10_1___3;Intensity Group10_2___1;Intensity Group10_2___2;Intensity Group10_2___3;Intensity Group10_3___1;Intensity Group10_3___2;Intensity Group10_3___3;Intensity Group10_4___1;Intensity Group10_4___2;Intensity Group10_4___3;Intensity Group11_1___1;Intensity Group11_1___2;Intensity Group11_1___3;Intensity Group11_2___1;Intensity Group11_2___2;Intensity Group11_2___3;Intensity Group11_3___1;Intensity Group11_3___2;Intensity Group11_3___3;Intensity Group11_4___1;Intensity Group11_4___2;Intensity Group11_4___3;Intensity Group12_1___1;Intensity Group12_1___2;Intensity Group12_1___3;Intensity Group12_2___1;Intensity Group12_2___2;Intensity Group12_2___3;Intensity Group12_3___1;Intensity Group12_3___2;Intensity Group12_3___3;Intensity Group12_4___1;Intensity Group12_4___2;Intensity Group12_4___3;Intensity Group13_1___1;Intensity Group13_1___2;Intensity Group13_1___3;Intensity Group13_2___1;Intensity Group13_2___2;Intensity Group13_2___3;Intensity Group13_3___1;Intensity Group13_3___2;Intensity Group13_3___3;Intensity Group13_4___1;Intensity Group13_4___2;Intensity Group13_4___3;Intensity Group14_1___1;Intensity Group14_1___2;Intensity Group14_1___3;Intensity Group14_2___1;Intensity Group14_2___2;Intensity Group14_2___3;Intensity Group14_3___1;Intensity Group14_3___2;Intensity Group14_3___3;Intensity Group14_4___1;Intensity Group14_4___2;Intensity Group14_4___3;Intensity Group15_1___1;Intensity Group15_1___2;Intensity Group15_1___3;Intensity Group15_2___1;Intensity Group15_2___2;Intensity Group15_2___3;Intensity Group15_3___1;Intensity Group15_3___2;Intensity Group15_3___3;Intensity Group15_4___1;Intensity Group15_4___2;Intensity Group15_4___3;Intensity Group16_1___1;Intensity Group16_1___2;Intensity Group16_1___3;Intensity Group16_2___1;Intensity Group16_2___2;Intensity Group16_2___3;Intensity Group16_3___1;Intensity Group16_3___2;Intensity Group16_3___3;Intensity Group16_4___1;Intensity Group16_4___2;Intensity Group16_4___3;Intensity Group17_1___1;Intensity Group17_1___2;Intensity Group17_1___3;Intensity Group17_2___1;Intensity Group17_2___2;Intensity Group17_2___3;Intensity Group17_3___1;Intensity Group17_3___2;Intensity Group17_3___3;Intensity Group17_4___1;Intensity Group17_4___2;Intensity Group17_4___3;Occupancy Group01_1;Occupancy ratioGroup01_1;Occupancy error scale Group01_1;Occupancy Group01_2;Occupancy ratioGroup01_2;Occupancy error scale Group01_2;Occupancy Group01_3;Occupancy ratioGroup01_3;Occupancy error scale Group01_3;Occupancy Group01_4;Occupancy ratioGroup01_4;Occupancy error scale Group01_4;Occupancy Group02_1;Occupancy ratioGroup02_1;Occupancy error scale Group02_1;Occupancy Group02_2;Occupancy ratioGroup02_2;Occupancy error scale Group02_2;Occupancy Group02_3;Occupancy ratioGroup02_3;Occupancy error scale Group02_3;Occupancy Group02_4;Occupancy ratioGroup02_4;Occupancy error scale Group02_4;Occupancy Group03_1;Occupancy ratioGroup03_1;Occupancy error scale Group03_1;Occupancy Group03_2;Occupancy ratioGroup03_2;Occupancy error scale Group03_2;Occupancy Group03_3;Occupancy ratioGroup03_3;Occupancy error scale Group03_3;Occupancy Group03_4;Occupancy ratioGroup03_4;Occupancy error scale Group03_4;Occupancy Group04_1;Occupancy ratioGroup04_1;Occupancy error scale Group04_1;Occupancy Group04_2;Occupancy ratioGroup04_2;Occupancy error scale Group04_2;Occupancy Group04_3;Occupancy ratioGroup04_3;Occupancy error scale Group04_3;Occupancy Group04_4;Occupancy ratioGroup04_4;Occupancy error scale Group04_4;Occupancy Group05_1;Occupancy ratioGroup05_1;Occupancy error scale Group05_1;Occupancy Group05_2;Occupancy ratioGroup05_2;Occupancy error scale Group05_2;Occupancy Group05_3;Occupancy ratioGroup05_3;Occupancy error scale Group05_3;Occupancy Group05_4;Occupancy ratioGroup05_4;Occupancy error scale Group05_4;Occupancy Group06_1;Occupancy ratioGroup06_1;Occupancy error scale Group06_1;Occupancy Group06_2;Occupancy ratioGroup06_2;Occupancy error scale Group06_2;Occupancy Group06_3;Occupancy ratioGroup06_3;Occupancy error scale Group06_3;Occupancy Group06_4;Occupancy ratioGroup06_4;Occupancy error scale Group06_4;Occupancy Group07_1;Occupancy ratioGroup07_1;Occupancy error scale Group07_1;Occupancy Group07_2;Occupancy ratioGroup07_2;Occupancy error scale Group07_2;Occupancy Group07_3;Occupancy ratioGroup07_3;Occupancy error scale Group07_3;Occupancy Group07_4;Occupancy ratioGroup07_4;Occupancy error scale Group07_4;Occupancy Group08_1;Occupancy ratioGroup08_1;Occupancy error scale Group08_1;Occupancy Group08_2;Occupancy ratioGroup08_2;Occupancy error scale Group08_2;Occupancy Group08_3;Occupancy ratioGroup08_3;Occupancy error scale Group08_3;Occupancy Group08_4;Occupancy ratioGroup08_4;Occupancy error scale Group08_4;Occupancy Group09_1;Occupancy ratioGroup09_1;Occupancy error scale Group09_1;Occupancy Group09_2;Occupancy ratioGroup09_2;Occupancy error scale Group09_2;Occupancy Group09_3;Occupancy ratioGroup09_3;Occupancy error scale Group09_3;Occupancy Group09_4;Occupancy ratioGroup09_4;Occupancy error scale Group09_4;Occupancy Group10_1;Occupancy ratioGroup10_1;Occupancy error scale Group10_1;Occupancy Group10_2;Occupancy ratioGroup10_2;Occupancy error scale Group10_2;Occupancy Group10_3;Occupancy ratioGroup10_3;Occupancy error scale Group10_3;Occupancy Group10_4;Occupancy ratioGroup10_4;Occupancy error scale Group10_4;Occupancy Group11_1;Occupancy ratioGroup11_1;Occupancy error scale Group11_1;Occupancy Group11_2;Occupancy ratioGroup11_2;Occupancy error scale Group11_2;Occupancy Group11_3;Occupancy ratioGroup11_3;Occupancy error scale Group11_3;Occupancy Group11_4;Occupancy ratioGroup11_4;Occupancy error scale Group11_4;Occupancy Group12_1;Occupancy ratioGroup12_1;Occupancy error scale Group12_1;Occupancy Group12_2;Occupancy ratioGroup12_2;Occupancy error scale Group12_2;Occupancy Group12_3;Occupancy ratioGroup12_3;Occupancy error scale Group12_3;Occupancy Group12_4;Occupancy ratioGroup12_4;Occupancy error scale Group12_4;Occupancy Group13_1;Occupancy ratioGroup13_1;Occupancy error scale Group13_1;Occupancy Group13_2;Occupancy ratioGroup13_2;Occupancy error scale Group13_2;Occupancy Group13_3;Occupancy ratioGroup13_3;Occupancy error scale Group13_3;Occupancy Group13_4;Occupancy ratioGroup13_4;Occupancy error scale Group13_4;Occupancy Group14_1;Occupancy ratioGroup14_1;Occupancy error scale Group14_1;Occupancy Group14_2;Occupancy ratioGroup14_2;Occupancy error scale Group14_2;Occupancy Group14_3;Occupancy ratioGroup14_3;Occupancy error scale Group14_3;Occupancy Group14_4;Occupancy ratioGroup14_4;Occupancy error scale Group14_4;Occupancy Group15_1;Occupancy ratioGroup15_1;Occupancy error scale Group15_1;Occupancy Group15_2;Occupancy ratioGroup15_2;Occupancy error scale Group15_2;Occupancy Group15_3;Occupancy ratioGroup15_3;Occupancy error scale Group15_3;Occupancy Group15_4;Occupancy ratioGroup15_4;Occupancy error scale Group15_4;Occupancy Group16_1;Occupancy ratioGroup16_1;Occupancy error scale Group16_1;Occupancy Group16_2;Occupancy ratioGroup16_2;Occupancy error scale Group16_2;Occupancy Group16_3;Occupancy ratioGroup16_3;Occupancy error scale Group16_3;Occupancy Group16_4;Occupancy ratioGroup16_4;Occupancy error scale Group16_4;Occupancy Group17_1;Occupancy ratioGroup17_1;Occupancy error scale Group17_1;Occupancy Group17_2;Occupancy ratioGroup17_2;Occupancy error scale Group17_2;Occupancy Group17_3;Occupancy ratioGroup17_3;Occupancy error scale Group17_3;Occupancy Group17_4;Occupancy ratioGroup17_4;Occupancy error scale Group17_4;Reverse;Potential contaminant;id;Protein group IDs;Positions;Position;Peptide IDs;Mod. peptide IDs;Evidence IDs;MS/MS IDs;Best localization evidence ID;Best localization MS/MS ID;Best localization raw file;Best localization scan number;Best score evidence ID;Best score MS/MS ID;Best score raw file;Best score scan number;Best PEP evidence ID;Best PEP MS/MS ID;Best PEP raw file;Best PEP scan number
+505;506;507;508;509;510;511;512;513;514;515;516;517;518;519;520;521;522;523;524;525;526;527;528;529;530;531;532;533;534;535;536;537;538;539;540;541;542;543;544;545;546;547;548;549;550;551;552;553;554;555;556;557;558;559;560;561;562;563;564;565;566;567;568;569;570;571;572;573;574;575;576;577;578;579;580;581;582;583;584;585;586;587;588;589;590;591;592;593;594;595;596;597;598;599;600;601;602;603;604;605;606;607;608;609;610;611;612;613;614;615;616;617;618;619;620;621;622;623;624;625;626;627;628;629;630;631;632;633;634;635;636;637;638;639;640;641;642;643;644;645;646;647;648;649;650;651;652;653;654;655;656;657;658;659;660;661;662;663;664;665;666;667;668;669;670;671;672;673;674;675;676;677;678;679;680;681;682;683;684;685;686;687;688;689;690;691;692;693;694;695;696;697;698;699;700;701;702;703;704;705;706;707;708
+7;9;10;11;12;295;364;918
+287;294;913;914;916
+0;1;2;3;4;5;288;291;915
+286
+False</Value>
+            <MainFilterParameters>
+              <ArrayOfParameters />
+            </MainFilterParameters>
+            <NumericalFilterParameters>
+              <ArrayOfParameters />
+            </NumericalFilterParameters>
+          </PerseusLoadMatrixParamWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Limit rows">
+            <Value>false</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Number of rows">
+                    <Value>1000</Value>
+                  </IntParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix4</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>68</Y>
+      <Id>4</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Expand site table</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>106</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false" />
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>4</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix5</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>144</Y>
+      <Id>5</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on categorical column</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>182</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Column">
+            <Value>3</Value>
+            <Values>
+              <Item>Amino acid</Item>
+              <Item>Charge</Item>
+              <Item>Reverse</Item>
+              <Item>Potential contaminant</Item>
+              <Item>Protein group IDs</Item>
+              <Item>Multiplicity</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>S</Item>
+                      <Item>T</Item>
+                      <Item>Y</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>1</Item>
+                      <Item>2</Item>
+                      <Item>3</Item>
+                      <Item>4</Item>
+                      <Item>5</Item>
+                      <Item>6</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>___1</Item>
+                      <Item>___2</Item>
+                      <Item>___3</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Remove matching rows</Item>
+              <Item>Keep matching rows</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical column</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>5</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix6</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>220</Y>
+      <Id>6</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on categorical column</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>258</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Column">
+            <Value>2</Value>
+            <Values>
+              <Item>Amino acid</Item>
+              <Item>Charge</Item>
+              <Item>Reverse</Item>
+              <Item>Potential contaminant</Item>
+              <Item>Protein group IDs</Item>
+              <Item>Multiplicity</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>S</Item>
+                      <Item>T</Item>
+                      <Item>Y</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>1</Item>
+                      <Item>2</Item>
+                      <Item>3</Item>
+                      <Item>4</Item>
+                      <Item>5</Item>
+                      <Item>6</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>___1</Item>
+                      <Item>___2</Item>
+                      <Item>___3</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Remove matching rows</Item>
+              <Item>Keep matching rows</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical column</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>6</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix7</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>296</Y>
+      <Id>7</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Transform</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>334</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Transformation">
+            <Value>log2(x)</Value>
+          </StringParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+              <Item>6</Item>
+              <Item>7</Item>
+              <Item>8</Item>
+              <Item>9</Item>
+              <Item>10</Item>
+              <Item>11</Item>
+              <Item>12</Item>
+              <Item>13</Item>
+              <Item>14</Item>
+              <Item>15</Item>
+              <Item>16</Item>
+              <Item>17</Item>
+              <Item>18</Item>
+              <Item>19</Item>
+              <Item>20</Item>
+              <Item>21</Item>
+              <Item>22</Item>
+              <Item>23</Item>
+              <Item>24</Item>
+              <Item>25</Item>
+              <Item>26</Item>
+              <Item>27</Item>
+              <Item>28</Item>
+              <Item>29</Item>
+              <Item>30</Item>
+              <Item>31</Item>
+              <Item>32</Item>
+              <Item>33</Item>
+              <Item>34</Item>
+              <Item>35</Item>
+              <Item>36</Item>
+              <Item>37</Item>
+              <Item>38</Item>
+              <Item>39</Item>
+              <Item>40</Item>
+              <Item>41</Item>
+              <Item>42</Item>
+              <Item>43</Item>
+              <Item>44</Item>
+              <Item>45</Item>
+              <Item>46</Item>
+              <Item>47</Item>
+              <Item>48</Item>
+              <Item>49</Item>
+              <Item>50</Item>
+              <Item>51</Item>
+              <Item>52</Item>
+              <Item>53</Item>
+              <Item>54</Item>
+              <Item>55</Item>
+              <Item>56</Item>
+              <Item>57</Item>
+              <Item>58</Item>
+              <Item>59</Item>
+              <Item>60</Item>
+              <Item>61</Item>
+              <Item>62</Item>
+              <Item>63</Item>
+              <Item>64</Item>
+              <Item>65</Item>
+              <Item>66</Item>
+              <Item>67</Item>
+            </Value>
+            <Values>
+              <Item>Intensity Group01_1</Item>
+              <Item>Intensity Group01_2</Item>
+              <Item>Intensity Group01_3</Item>
+              <Item>Intensity Group01_4</Item>
+              <Item>Intensity Group02_1</Item>
+              <Item>Intensity Group02_2</Item>
+              <Item>Intensity Group02_3</Item>
+              <Item>Intensity Group02_4</Item>
+              <Item>Intensity Group03_1</Item>
+              <Item>Intensity Group03_2</Item>
+              <Item>Intensity Group03_3</Item>
+              <Item>Intensity Group03_4</Item>
+              <Item>Intensity Group04_1</Item>
+              <Item>Intensity Group04_2</Item>
+              <Item>Intensity Group04_3</Item>
+              <Item>Intensity Group04_4</Item>
+              <Item>Intensity Group05_1</Item>
+              <Item>Intensity Group05_2</Item>
+              <Item>Intensity Group05_3</Item>
+              <Item>Intensity Group05_4</Item>
+              <Item>Intensity Group06_1</Item>
+              <Item>Intensity Group06_2</Item>
+              <Item>Intensity Group06_3</Item>
+              <Item>Intensity Group06_4</Item>
+              <Item>Intensity Group07_1</Item>
+              <Item>Intensity Group07_2</Item>
+              <Item>Intensity Group07_3</Item>
+              <Item>Intensity Group07_4</Item>
+              <Item>Intensity Group08_1</Item>
+              <Item>Intensity Group08_2</Item>
+              <Item>Intensity Group08_3</Item>
+              <Item>Intensity Group08_4</Item>
+              <Item>Intensity Group09_1</Item>
+              <Item>Intensity Group09_2</Item>
+              <Item>Intensity Group09_3</Item>
+              <Item>Intensity Group09_4</Item>
+              <Item>Intensity Group10_1</Item>
+              <Item>Intensity Group10_2</Item>
+              <Item>Intensity Group10_3</Item>
+              <Item>Intensity Group10_4</Item>
+              <Item>Intensity Group11_1</Item>
+              <Item>Intensity Group11_2</Item>
+              <Item>Intensity Group11_3</Item>
+              <Item>Intensity Group11_4</Item>
+              <Item>Intensity Group12_1</Item>
+              <Item>Intensity Group12_2</Item>
+              <Item>Intensity Group12_3</Item>
+              <Item>Intensity Group12_4</Item>
+              <Item>Intensity Group13_1</Item>
+              <Item>Intensity Group13_2</Item>
+              <Item>Intensity Group13_3</Item>
+              <Item>Intensity Group13_4</Item>
+              <Item>Intensity Group14_1</Item>
+              <Item>Intensity Group14_2</Item>
+              <Item>Intensity Group14_3</Item>
+              <Item>Intensity Group14_4</Item>
+              <Item>Intensity Group15_1</Item>
+              <Item>Intensity Group15_2</Item>
+              <Item>Intensity Group15_3</Item>
+              <Item>Intensity Group15_4</Item>
+              <Item>Intensity Group16_1</Item>
+              <Item>Intensity Group16_2</Item>
+              <Item>Intensity Group16_3</Item>
+              <Item>Intensity Group16_4</Item>
+              <Item>Intensity Group17_1</Item>
+              <Item>Intensity Group17_2</Item>
+              <Item>Intensity Group17_3</Item>
+              <Item>Intensity Group17_4</Item>
+              <Item>Localization prob</Item>
+              <Item>PEP</Item>
+              <Item>Score</Item>
+              <Item>Delta score</Item>
+              <Item>Score for localization</Item>
+              <Item>Mass error [ppm]</Item>
+              <Item>Intensity</Item>
+              <Item>Position</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>7</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix8</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>372</Y>
+      <Id>8</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Categorical annotation rows</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>410</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Action">
+            <Value>1</Value>
+            <Values>
+              <Item>Create</Item>
+              <Item>Create from experiment name</Item>
+              <Item>Edit</Item>
+              <Item>Rename</Item>
+              <Item>Delete</Item>
+              <Item>Write template file</Item>
+              <Item>Read from file</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Row name">
+                    <Value>Grouping1</Value>
+                  </StringParamWf>
+                  <DictionaryStringValueParamWf Type="BaseLib.Param.DictionaryStringValueParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values">
+                    <Value>
+                      <Dictionary>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group01_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group01_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group01_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group01_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group01_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group01_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group01_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group01_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group02_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group02_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group02_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group02_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group02_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group02_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group02_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group02_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group03_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group03_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group03_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group03_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group03_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group03_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group03_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group03_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group04_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group04_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group04_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group04_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group04_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group04_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group04_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group04_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group05_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group05_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group05_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group05_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group05_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group05_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group05_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group05_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group06_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group06_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group06_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group06_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group06_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group06_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group06_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group06_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group07_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group07_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group07_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group07_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group07_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group07_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group07_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group07_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group08_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group08_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group08_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group08_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group08_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group08_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group08_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group08_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group09_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group09_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group09_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group09_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group09_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group09_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group09_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group09_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group10_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group10_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group10_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group10_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group10_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group10_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group10_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group10_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group11_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group11_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group11_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group11_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group11_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group11_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group11_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group11_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group12_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group12_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group12_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group12_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group12_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group12_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group12_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group12_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group13_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group13_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group13_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group13_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group13_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group13_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group13_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group13_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group14_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group14_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group14_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group14_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group14_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group14_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group14_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group14_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group15_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group15_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group15_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group15_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group15_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group15_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group15_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group15_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group16_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group16_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group16_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group16_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group16_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group16_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group16_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group16_4</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group17_1</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group17_1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group17_2</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group17_2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group17_3</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group17_3</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>Intensity Group17_4</string>
+                          </Key>
+                          <Value>
+                            <string>Intensity Group17_4</string>
+                          </Value>
+                        </Item>
+                      </Dictionary>
+                    </Value>
+                  </DictionaryStringValueParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Name">
+                    <Value>Grouping</Value>
+                  </StringParamWf>
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Pattern">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>..._01,02,03</Item>
+                      <Item>(LFQ) intensity ..._01,02,03</Item>
+                      <Item>(Normalized) ratio H/L ..._01,02,03</Item>
+                      <Item>match regular expression</Item>
+                      <Item>replace regular expression</Item>
+                    </Values>
+                    <SubParams>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Regex">
+                            <Value></Value>
+                          </StringParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Regex">
+                            <Value></Value>
+                          </StringParamWf>
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Replace with">
+                            <Value></Value>
+                          </StringParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                    </SubParams>
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                    <SubParams />
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                  </SingleChoiceParamWf>
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="New name">
+                    <Value></Value>
+                  </StringParamWf>
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="New description">
+                    <Value></Value>
+                  </StringParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <FileParamWf Type="BaseLib.Param.FileParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Output file">
+                    <Value>Groups.txt</Value>
+                  </FileParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <FileParamWf Type="BaseLib.Param.FileParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Input file">
+                    <Value></Value>
+                  </FileParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>8</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix9</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>448</Y>
+      <Id>9</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on valid values</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>486</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Min. valids">
+            <Value>1</Value>
+            <Values>
+              <Item>Number</Item>
+              <Item>Percentage</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number of values">
+                    <Value>3</Value>
+                  </IntParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage of values">
+                    <Value>70</Value>
+                  </IntParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>2</Value>
+            <Values>
+              <Item>In total</Item>
+              <Item>In each group</Item>
+              <Item>In at least one group</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false" />
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Grouping</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Grouping</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values should be">
+            <Value>0</Value>
+            <Values>
+              <Item>Valid</Item>
+              <Item>Greater than</Item>
+              <Item>Greater or equal</Item>
+              <Item>Less than</Item>
+              <Item>Less or equal</Item>
+              <Item>Between</Item>
+              <Item>Outside</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false" />
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Minimum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Maximum">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical row</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>9</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix10</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>524</Y>
+      <Id>10</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Replace missing values from normal distribution</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>562</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Width">
+            <Value>0.3</Value>
+          </DoubleParamWf>
+          <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Down shift">
+            <Value>1.8</Value>
+          </DoubleParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>1</Value>
+            <Values>
+              <Item>Total matrix</Item>
+              <Item>Separately for each column</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+              <Item>6</Item>
+              <Item>7</Item>
+              <Item>8</Item>
+              <Item>9</Item>
+              <Item>10</Item>
+              <Item>11</Item>
+              <Item>12</Item>
+              <Item>13</Item>
+              <Item>14</Item>
+              <Item>15</Item>
+              <Item>16</Item>
+              <Item>17</Item>
+              <Item>18</Item>
+              <Item>19</Item>
+              <Item>20</Item>
+              <Item>21</Item>
+              <Item>22</Item>
+              <Item>23</Item>
+              <Item>24</Item>
+              <Item>25</Item>
+              <Item>26</Item>
+              <Item>27</Item>
+              <Item>28</Item>
+              <Item>29</Item>
+              <Item>30</Item>
+              <Item>31</Item>
+              <Item>32</Item>
+              <Item>33</Item>
+              <Item>34</Item>
+              <Item>35</Item>
+              <Item>36</Item>
+              <Item>37</Item>
+              <Item>38</Item>
+              <Item>39</Item>
+              <Item>40</Item>
+              <Item>41</Item>
+              <Item>42</Item>
+              <Item>43</Item>
+              <Item>44</Item>
+              <Item>45</Item>
+              <Item>46</Item>
+              <Item>47</Item>
+              <Item>48</Item>
+              <Item>49</Item>
+              <Item>50</Item>
+              <Item>51</Item>
+              <Item>52</Item>
+              <Item>53</Item>
+              <Item>54</Item>
+              <Item>55</Item>
+              <Item>56</Item>
+              <Item>57</Item>
+              <Item>58</Item>
+              <Item>59</Item>
+              <Item>60</Item>
+              <Item>61</Item>
+              <Item>62</Item>
+              <Item>63</Item>
+              <Item>64</Item>
+              <Item>65</Item>
+              <Item>66</Item>
+              <Item>67</Item>
+            </Value>
+            <Values>
+              <Item>Intensity Group01_1</Item>
+              <Item>Intensity Group01_2</Item>
+              <Item>Intensity Group01_3</Item>
+              <Item>Intensity Group01_4</Item>
+              <Item>Intensity Group02_1</Item>
+              <Item>Intensity Group02_2</Item>
+              <Item>Intensity Group02_3</Item>
+              <Item>Intensity Group02_4</Item>
+              <Item>Intensity Group03_1</Item>
+              <Item>Intensity Group03_2</Item>
+              <Item>Intensity Group03_3</Item>
+              <Item>Intensity Group03_4</Item>
+              <Item>Intensity Group04_1</Item>
+              <Item>Intensity Group04_2</Item>
+              <Item>Intensity Group04_3</Item>
+              <Item>Intensity Group04_4</Item>
+              <Item>Intensity Group05_1</Item>
+              <Item>Intensity Group05_2</Item>
+              <Item>Intensity Group05_3</Item>
+              <Item>Intensity Group05_4</Item>
+              <Item>Intensity Group06_1</Item>
+              <Item>Intensity Group06_2</Item>
+              <Item>Intensity Group06_3</Item>
+              <Item>Intensity Group06_4</Item>
+              <Item>Intensity Group07_1</Item>
+              <Item>Intensity Group07_2</Item>
+              <Item>Intensity Group07_3</Item>
+              <Item>Intensity Group07_4</Item>
+              <Item>Intensity Group08_1</Item>
+              <Item>Intensity Group08_2</Item>
+              <Item>Intensity Group08_3</Item>
+              <Item>Intensity Group08_4</Item>
+              <Item>Intensity Group09_1</Item>
+              <Item>Intensity Group09_2</Item>
+              <Item>Intensity Group09_3</Item>
+              <Item>Intensity Group09_4</Item>
+              <Item>Intensity Group10_1</Item>
+              <Item>Intensity Group10_2</Item>
+              <Item>Intensity Group10_3</Item>
+              <Item>Intensity Group10_4</Item>
+              <Item>Intensity Group11_1</Item>
+              <Item>Intensity Group11_2</Item>
+              <Item>Intensity Group11_3</Item>
+              <Item>Intensity Group11_4</Item>
+              <Item>Intensity Group12_1</Item>
+              <Item>Intensity Group12_2</Item>
+              <Item>Intensity Group12_3</Item>
+              <Item>Intensity Group12_4</Item>
+              <Item>Intensity Group13_1</Item>
+              <Item>Intensity Group13_2</Item>
+              <Item>Intensity Group13_3</Item>
+              <Item>Intensity Group13_4</Item>
+              <Item>Intensity Group14_1</Item>
+              <Item>Intensity Group14_2</Item>
+              <Item>Intensity Group14_3</Item>
+              <Item>Intensity Group14_4</Item>
+              <Item>Intensity Group15_1</Item>
+              <Item>Intensity Group15_2</Item>
+              <Item>Intensity Group15_3</Item>
+              <Item>Intensity Group15_4</Item>
+              <Item>Intensity Group16_1</Item>
+              <Item>Intensity Group16_2</Item>
+              <Item>Intensity Group16_3</Item>
+              <Item>Intensity Group16_4</Item>
+              <Item>Intensity Group17_1</Item>
+              <Item>Intensity Group17_2</Item>
+              <Item>Intensity Group17_3</Item>
+              <Item>Intensity Group17_4</Item>
+              <Item>Localization prob</Item>
+              <Item>PEP</Item>
+              <Item>Score</Item>
+              <Item>Delta score</Item>
+              <Item>Score for localization</Item>
+              <Item>Mass error [ppm]</Item>
+              <Item>Intensity</Item>
+              <Item>Position</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>10</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix11</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>600</Y>
+      <Id>11</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+      <Analyses>
+        <AnalysisInfoXml>
+          <Name>Histogram</Name>
+          <Type>0</Type>
+          <Parameters>
+            <ParameterGroup Name="" CollapsedDefault="false">
+              <MultiChoiceParam Type="MqApi.Param.MultiChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+                <Value>
+                  <Item>0</Item>
+                  <Item>1</Item>
+                  <Item>2</Item>
+                  <Item>3</Item>
+                  <Item>4</Item>
+                  <Item>5</Item>
+                  <Item>6</Item>
+                  <Item>7</Item>
+                  <Item>8</Item>
+                  <Item>9</Item>
+                  <Item>10</Item>
+                  <Item>11</Item>
+                  <Item>12</Item>
+                  <Item>13</Item>
+                  <Item>14</Item>
+                  <Item>15</Item>
+                  <Item>16</Item>
+                  <Item>17</Item>
+                  <Item>18</Item>
+                  <Item>19</Item>
+                  <Item>20</Item>
+                  <Item>21</Item>
+                  <Item>22</Item>
+                  <Item>23</Item>
+                  <Item>24</Item>
+                  <Item>25</Item>
+                  <Item>26</Item>
+                  <Item>27</Item>
+                  <Item>28</Item>
+                  <Item>29</Item>
+                  <Item>30</Item>
+                  <Item>31</Item>
+                  <Item>32</Item>
+                  <Item>33</Item>
+                  <Item>34</Item>
+                  <Item>35</Item>
+                  <Item>36</Item>
+                  <Item>37</Item>
+                  <Item>38</Item>
+                  <Item>39</Item>
+                  <Item>40</Item>
+                  <Item>41</Item>
+                  <Item>42</Item>
+                  <Item>43</Item>
+                  <Item>44</Item>
+                  <Item>45</Item>
+                  <Item>46</Item>
+                  <Item>47</Item>
+                  <Item>48</Item>
+                  <Item>49</Item>
+                  <Item>50</Item>
+                  <Item>51</Item>
+                  <Item>52</Item>
+                  <Item>53</Item>
+                  <Item>54</Item>
+                  <Item>55</Item>
+                  <Item>56</Item>
+                  <Item>57</Item>
+                  <Item>58</Item>
+                  <Item>59</Item>
+                  <Item>60</Item>
+                  <Item>61</Item>
+                  <Item>62</Item>
+                  <Item>63</Item>
+                  <Item>64</Item>
+                  <Item>65</Item>
+                  <Item>66</Item>
+                  <Item>67</Item>
+                </Value>
+                <Values>
+                  <Item>Intensity Group01_1</Item>
+                  <Item>Intensity Group01_2</Item>
+                  <Item>Intensity Group01_3</Item>
+                  <Item>Intensity Group01_4</Item>
+                  <Item>Intensity Group02_1</Item>
+                  <Item>Intensity Group02_2</Item>
+                  <Item>Intensity Group02_3</Item>
+                  <Item>Intensity Group02_4</Item>
+                  <Item>Intensity Group03_1</Item>
+                  <Item>Intensity Group03_2</Item>
+                  <Item>Intensity Group03_3</Item>
+                  <Item>Intensity Group03_4</Item>
+                  <Item>Intensity Group04_1</Item>
+                  <Item>Intensity Group04_2</Item>
+                  <Item>Intensity Group04_3</Item>
+                  <Item>Intensity Group04_4</Item>
+                  <Item>Intensity Group05_1</Item>
+                  <Item>Intensity Group05_2</Item>
+                  <Item>Intensity Group05_3</Item>
+                  <Item>Intensity Group05_4</Item>
+                  <Item>Intensity Group06_1</Item>
+                  <Item>Intensity Group06_2</Item>
+                  <Item>Intensity Group06_3</Item>
+                  <Item>Intensity Group06_4</Item>
+                  <Item>Intensity Group07_1</Item>
+                  <Item>Intensity Group07_2</Item>
+                  <Item>Intensity Group07_3</Item>
+                  <Item>Intensity Group07_4</Item>
+                  <Item>Intensity Group08_1</Item>
+                  <Item>Intensity Group08_2</Item>
+                  <Item>Intensity Group08_3</Item>
+                  <Item>Intensity Group08_4</Item>
+                  <Item>Intensity Group09_1</Item>
+                  <Item>Intensity Group09_2</Item>
+                  <Item>Intensity Group09_3</Item>
+                  <Item>Intensity Group09_4</Item>
+                  <Item>Intensity Group10_1</Item>
+                  <Item>Intensity Group10_2</Item>
+                  <Item>Intensity Group10_3</Item>
+                  <Item>Intensity Group10_4</Item>
+                  <Item>Intensity Group11_1</Item>
+                  <Item>Intensity Group11_2</Item>
+                  <Item>Intensity Group11_3</Item>
+                  <Item>Intensity Group11_4</Item>
+                  <Item>Intensity Group12_1</Item>
+                  <Item>Intensity Group12_2</Item>
+                  <Item>Intensity Group12_3</Item>
+                  <Item>Intensity Group12_4</Item>
+                  <Item>Intensity Group13_1</Item>
+                  <Item>Intensity Group13_2</Item>
+                  <Item>Intensity Group13_3</Item>
+                  <Item>Intensity Group13_4</Item>
+                  <Item>Intensity Group14_1</Item>
+                  <Item>Intensity Group14_2</Item>
+                  <Item>Intensity Group14_3</Item>
+                  <Item>Intensity Group14_4</Item>
+                  <Item>Intensity Group15_1</Item>
+                  <Item>Intensity Group15_2</Item>
+                  <Item>Intensity Group15_3</Item>
+                  <Item>Intensity Group15_4</Item>
+                  <Item>Intensity Group16_1</Item>
+                  <Item>Intensity Group16_2</Item>
+                  <Item>Intensity Group16_3</Item>
+                  <Item>Intensity Group16_4</Item>
+                  <Item>Intensity Group17_1</Item>
+                  <Item>Intensity Group17_2</Item>
+                  <Item>Intensity Group17_3</Item>
+                  <Item>Intensity Group17_4</Item>
+                  <Item>Localization prob</Item>
+                  <Item>PEP</Item>
+                  <Item>Score</Item>
+                  <Item>Delta score</Item>
+                  <Item>Score for localization</Item>
+                  <Item>Mass error [ppm]</Item>
+                  <Item>Intensity</Item>
+                  <Item>Position</Item>
+                  <Item>Number Of Imputations</Item>
+                </Values>
+              </MultiChoiceParam>
+            </ParameterGroup>
+          </Parameters>
+        </AnalysisInfoXml>
+        <AnalysisInfoXml>
+          <Name>Principal component analysis</Name>
+          <Type>0</Type>
+          <Parameters>
+            <ParameterGroup Name="" CollapsedDefault="false">
+              <BoolWithSubParams Type="MqApi.Param.BoolWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Category enrichment in components">
+                <Value>false</Value>
+                <SubParamsFalse>
+                  <Parameters />
+                </SubParamsFalse>
+                <SubParamsTrue>
+                  <Parameters>
+                    <ParameterGroup Name="" CollapsedDefault="false">
+                      <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Number of components">
+                        <Value>5</Value>
+                      </IntParam>
+                      <SingleChoiceWithSubParams Type="MqApi.Param.SingleChoiceWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Cutoff method">
+                        <Value>1</Value>
+                        <Values>
+                          <Item>p-value</Item>
+                          <Item>Benjamini-Hochberg</Item>
+                        </Values>
+                        <SubParams>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="p-value threshold">
+                                <Value>0.05</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Benjamini-Hochberg FDR">
+                                <Value>0.05</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                        </SubParams>
+                      </SingleChoiceWithSubParams>
+                      <SingleChoiceParam Type="MqApi.Param.SingleChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Relative enrichment">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>&lt;None&gt;</Item>
+                          <Item>Proteins</Item>
+                          <Item>Positions within proteins</Item>
+                          <Item>Leading proteins</Item>
+                          <Item>Protein</Item>
+                          <Item>Protein names</Item>
+                          <Item>Gene names</Item>
+                          <Item>Sequence window</Item>
+                          <Item>Phospho (STY) Probabilities</Item>
+                          <Item>id</Item>
+                          <Item>Unique identifier</Item>
+                        </Values>
+                      </SingleChoiceParam>
+                    </ParameterGroup>
+                  </Parameters>
+                </SubParamsTrue>
+              </BoolWithSubParams>
+            </ParameterGroup>
+          </Parameters>
+        </AnalysisInfoXml>
+      </Analyses>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Two-sample tests</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>657</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+            <Value>0</Value>
+            <Values>
+              <Item>Grouping</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="First group (right)" Repeats="true">
+                    <Value>
+                      <Item>3</Item>
+                    </Value>
+                    <Values>
+                      <Item>Intensity Group01</Item>
+                      <Item>Intensity Group02</Item>
+                      <Item>Intensity Group03</Item>
+                      <Item>Intensity Group04</Item>
+                      <Item>Intensity Group05</Item>
+                      <Item>Intensity Group06</Item>
+                      <Item>Intensity Group07</Item>
+                      <Item>Intensity Group08</Item>
+                      <Item>Intensity Group09</Item>
+                      <Item>Intensity Group10</Item>
+                      <Item>Intensity Group11</Item>
+                      <Item>Intensity Group12</Item>
+                      <Item>Intensity Group13</Item>
+                      <Item>Intensity Group14</Item>
+                      <Item>Intensity Group15</Item>
+                      <Item>Intensity Group16</Item>
+                      <Item>Intensity Group17</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Second groups mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Specify individual groups</Item>
+                      <Item>Single control group</Item>
+                      <Item>Complement</Item>
+                    </Values>
+                    <SubParams>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Second group (left)" Repeats="true">
+                            <Value>
+                              <Item>14</Item>
+                            </Value>
+                            <Values>
+                              <Item>Intensity Group01</Item>
+                              <Item>Intensity Group02</Item>
+                              <Item>Intensity Group03</Item>
+                              <Item>Intensity Group04</Item>
+                              <Item>Intensity Group05</Item>
+                              <Item>Intensity Group06</Item>
+                              <Item>Intensity Group07</Item>
+                              <Item>Intensity Group08</Item>
+                              <Item>Intensity Group09</Item>
+                              <Item>Intensity Group10</Item>
+                              <Item>Intensity Group11</Item>
+                              <Item>Intensity Group12</Item>
+                              <Item>Intensity Group13</Item>
+                              <Item>Intensity Group14</Item>
+                              <Item>Intensity Group15</Item>
+                              <Item>Intensity Group16</Item>
+                              <Item>Intensity Group17</Item>
+                            </Values>
+                          </MultiChoiceParamWf>
+                          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Paired">
+                            <Value>false</Value>
+                          </BoolParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Second group (left)">
+                            <Value>1</Value>
+                            <Values>
+                              <Item>Intensity Group01</Item>
+                              <Item>Intensity Group02</Item>
+                              <Item>Intensity Group03</Item>
+                              <Item>Intensity Group04</Item>
+                              <Item>Intensity Group05</Item>
+                              <Item>Intensity Group06</Item>
+                              <Item>Intensity Group07</Item>
+                              <Item>Intensity Group08</Item>
+                              <Item>Intensity Group09</Item>
+                              <Item>Intensity Group10</Item>
+                              <Item>Intensity Group11</Item>
+                              <Item>Intensity Group12</Item>
+                              <Item>Intensity Group13</Item>
+                              <Item>Intensity Group14</Item>
+                              <Item>Intensity Group15</Item>
+                              <Item>Intensity Group16</Item>
+                              <Item>Intensity Group17</Item>
+                            </Values>
+                          </SingleChoiceParamWf>
+                          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Paired">
+                            <Value>false</Value>
+                          </BoolParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters />
+                    </SubParams>
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Test">
+            <Value>0</Value>
+            <Values>
+              <Item>Student's T-test</Item>
+              <Item>Welch's T-test</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="S0">
+                    <Value>0.1</Value>
+                  </DoubleParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Side">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Both</Item>
+                      <Item>Right</Item>
+                      <Item>Left</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="S0">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Side">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Both</Item>
+                      <Item>Right</Item>
+                      <Item>Left</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Valid value filter">
+            <Value>true</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number of valid values">
+                    <Value>1</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>In total</Item>
+                      <Item>In both groups</Item>
+                      <Item>In at least one group</Item>
+                      <Item>In the first group</Item>
+                      <Item>In the second group</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage of valid values">
+                    <Value>0</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>In total</Item>
+                      <Item>In both groups</Item>
+                      <Item>In at least one group</Item>
+                      <Item>In the first group</Item>
+                      <Item>In the second group</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Use for truncation">
+            <Value>2</Value>
+            <Values>
+              <Item>p-value</Item>
+              <Item>Benjamini-Hochberg FDR</Item>
+              <Item>Permutation-based FDR</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Threshold p-value">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="FDR">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Report q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="FDR">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Report q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Number of randomizations">
+                    <Value>250</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Preserve grouping in randomizations">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>&lt;None&gt;</Item>
+                      <Item>Grouping</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Calculate combined score">
+            <Value>false</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Product</Item>
+                      <Item>Best</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Combined q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="-Log10 p-value">
+            <Value>true</Value>
+          </BoolParamWf>
+          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Suffix">
+            <Value></Value>
+          </StringParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>11</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix13</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>695</Y>
+      <Id>13</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix14</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>141</X>
+      <Y>695</Y>
+      <Id>14</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on categorical column</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>733</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Column">
+            <Value>6</Value>
+            <Values>
+              <Item>Amino acid</Item>
+              <Item>Charge</Item>
+              <Item>Reverse</Item>
+              <Item>Potential contaminant</Item>
+              <Item>Protein group IDs</Item>
+              <Item>Multiplicity</Item>
+              <Item>Student's T-test Significant Intensity Group04_Intensity Group15</Item>
+              <Item>Student's T-test significant</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>S</Item>
+                      <Item>T</Item>
+                      <Item>Y</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>1</Item>
+                      <Item>2</Item>
+                      <Item>3</Item>
+                      <Item>4</Item>
+                      <Item>5</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values>
+                      <Item>___1</Item>
+                      <Item>___2</Item>
+                      <Item>___3</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>Intensity Group04_Intensity Group15</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>1</Value>
+            <Values>
+              <Item>Remove matching rows</Item>
+              <Item>Keep matching rows</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical column</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>13</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix15</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>773</Y>
+      <Id>15</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Reorder/remove columns</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>811</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Main columns" Repeats="false">
+            <Value>
+              <Item>12</Item>
+              <Item>13</Item>
+              <Item>14</Item>
+              <Item>15</Item>
+              <Item>56</Item>
+              <Item>57</Item>
+              <Item>58</Item>
+              <Item>59</Item>
+            </Value>
+            <Values>
+              <Item>Intensity Group01_1</Item>
+              <Item>Intensity Group01_2</Item>
+              <Item>Intensity Group01_3</Item>
+              <Item>Intensity Group01_4</Item>
+              <Item>Intensity Group02_1</Item>
+              <Item>Intensity Group02_2</Item>
+              <Item>Intensity Group02_3</Item>
+              <Item>Intensity Group02_4</Item>
+              <Item>Intensity Group03_1</Item>
+              <Item>Intensity Group03_2</Item>
+              <Item>Intensity Group03_3</Item>
+              <Item>Intensity Group03_4</Item>
+              <Item>Intensity Group04_1</Item>
+              <Item>Intensity Group04_2</Item>
+              <Item>Intensity Group04_3</Item>
+              <Item>Intensity Group04_4</Item>
+              <Item>Intensity Group05_1</Item>
+              <Item>Intensity Group05_2</Item>
+              <Item>Intensity Group05_3</Item>
+              <Item>Intensity Group05_4</Item>
+              <Item>Intensity Group06_1</Item>
+              <Item>Intensity Group06_2</Item>
+              <Item>Intensity Group06_3</Item>
+              <Item>Intensity Group06_4</Item>
+              <Item>Intensity Group07_1</Item>
+              <Item>Intensity Group07_2</Item>
+              <Item>Intensity Group07_3</Item>
+              <Item>Intensity Group07_4</Item>
+              <Item>Intensity Group08_1</Item>
+              <Item>Intensity Group08_2</Item>
+              <Item>Intensity Group08_3</Item>
+              <Item>Intensity Group08_4</Item>
+              <Item>Intensity Group09_1</Item>
+              <Item>Intensity Group09_2</Item>
+              <Item>Intensity Group09_3</Item>
+              <Item>Intensity Group09_4</Item>
+              <Item>Intensity Group10_1</Item>
+              <Item>Intensity Group10_2</Item>
+              <Item>Intensity Group10_3</Item>
+              <Item>Intensity Group10_4</Item>
+              <Item>Intensity Group11_1</Item>
+              <Item>Intensity Group11_2</Item>
+              <Item>Intensity Group11_3</Item>
+              <Item>Intensity Group11_4</Item>
+              <Item>Intensity Group12_1</Item>
+              <Item>Intensity Group12_2</Item>
+              <Item>Intensity Group12_3</Item>
+              <Item>Intensity Group12_4</Item>
+              <Item>Intensity Group13_1</Item>
+              <Item>Intensity Group13_2</Item>
+              <Item>Intensity Group13_3</Item>
+              <Item>Intensity Group13_4</Item>
+              <Item>Intensity Group14_1</Item>
+              <Item>Intensity Group14_2</Item>
+              <Item>Intensity Group14_3</Item>
+              <Item>Intensity Group14_4</Item>
+              <Item>Intensity Group15_1</Item>
+              <Item>Intensity Group15_2</Item>
+              <Item>Intensity Group15_3</Item>
+              <Item>Intensity Group15_4</Item>
+              <Item>Intensity Group16_1</Item>
+              <Item>Intensity Group16_2</Item>
+              <Item>Intensity Group16_3</Item>
+              <Item>Intensity Group16_4</Item>
+              <Item>Intensity Group17_1</Item>
+              <Item>Intensity Group17_2</Item>
+              <Item>Intensity Group17_3</Item>
+              <Item>Intensity Group17_4</Item>
+            </Values>
+          </MultiChoiceParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Numerical columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+              <Item>6</Item>
+              <Item>7</Item>
+              <Item>8</Item>
+              <Item>9</Item>
+              <Item>10</Item>
+              <Item>11</Item>
+              <Item>12</Item>
+            </Value>
+            <Values>
+              <Item>Localization prob</Item>
+              <Item>PEP</Item>
+              <Item>Score</Item>
+              <Item>Delta score</Item>
+              <Item>Score for localization</Item>
+              <Item>Mass error [ppm]</Item>
+              <Item>Intensity</Item>
+              <Item>Position</Item>
+              <Item>Number Of Imputations</Item>
+              <Item>-Log Student's T-test p-value Intensity Group04_Intensity Group15</Item>
+              <Item>Student's T-test q-value Intensity Group04_Intensity Group15</Item>
+              <Item>Student's T-test Difference Intensity Group04_Intensity Group15</Item>
+              <Item>Student's T-test Test statistic Intensity Group04_Intensity Group15</Item>
+            </Values>
+          </MultiChoiceParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Multi-numerical columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+            </Value>
+            <Values>
+              <Item>Number of Phospho (STY)</Item>
+            </Values>
+          </MultiChoiceParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Categorical columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+              <Item>6</Item>
+              <Item>7</Item>
+            </Value>
+            <Values>
+              <Item>Amino acid</Item>
+              <Item>Charge</Item>
+              <Item>Reverse</Item>
+              <Item>Potential contaminant</Item>
+              <Item>Protein group IDs</Item>
+              <Item>Multiplicity</Item>
+              <Item>Student's T-test Significant Intensity Group04_Intensity Group15</Item>
+              <Item>Student's T-test significant</Item>
+            </Values>
+          </MultiChoiceParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Text columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+              <Item>6</Item>
+              <Item>7</Item>
+              <Item>8</Item>
+              <Item>9</Item>
+            </Value>
+            <Values>
+              <Item>Proteins</Item>
+              <Item>Positions within proteins</Item>
+              <Item>Leading proteins</Item>
+              <Item>Protein</Item>
+              <Item>Protein names</Item>
+              <Item>Gene names</Item>
+              <Item>Sequence window</Item>
+              <Item>Phospho (STY) Probabilities</Item>
+              <Item>id</Item>
+              <Item>Unique identifier</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>15</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix16</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>849</Y>
+      <Id>16</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Z-score</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>887</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Matrix access">
+            <Value>0</Value>
+            <Values>
+              <Item>Rows</Item>
+              <Item>Columns</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>&lt;No grouping&gt;</Item>
+                      <Item>Grouping</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters />
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Use median">
+            <Value>false</Value>
+          </BoolParamWf>
+          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Report mean and std. dev.">
+            <Value>false</Value>
+          </BoolParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>16</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix17</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>31</X>
+      <Y>925</Y>
+      <Id>17</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+      <Analyses>
+        <AnalysisInfoXml>
+          <Name>Hierarchical clustering</Name>
+          <Type>0</Type>
+          <Parameters>
+            <ParameterGroup Name="" CollapsedDefault="false">
+              <BoolWithSubParams Type="MqApi.Param.BoolWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Rows tree">
+                <Value>true</Value>
+                <SubParamsFalse>
+                  <Parameters />
+                </SubParamsFalse>
+                <SubParamsTrue>
+                  <Parameters>
+                    <ParameterGroup Name="" CollapsedDefault="false">
+                      <SingleChoiceWithSubParams Type="MqApi.Param.SingleChoiceWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Distance">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>Euclidean</Item>
+                          <Item>L1</Item>
+                          <Item>Maximum</Item>
+                          <Item>Lp</Item>
+                          <Item>Pearson correlation</Item>
+                          <Item>Spearman correlation</Item>
+                          <Item>Cosine</Item>
+                          <Item>Canberra</Item>
+                        </Values>
+                        <SubParams>
+                          <Parameters />
+                          <Parameters />
+                          <Parameters />
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="P">
+                                <Value>1.5</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                          <Parameters />
+                          <Parameters />
+                          <Parameters />
+                          <Parameters />
+                        </SubParams>
+                      </SingleChoiceWithSubParams>
+                      <SingleChoiceParam Type="MqApi.Param.SingleChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Linkage">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>Average</Item>
+                          <Item>Complete</Item>
+                          <Item>Single</Item>
+                        </Values>
+                      </SingleChoiceParam>
+                      <SingleChoiceParam Type="MqApi.Param.SingleChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Constraint">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>None</Item>
+                          <Item>Preserve order</Item>
+                          <Item>Preserve order (periodic)</Item>
+                        </Values>
+                      </SingleChoiceParam>
+                      <BoolWithSubParams Type="MqApi.Param.BoolWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Preprocess with k-means">
+                        <Value>true</Value>
+                        <SubParamsFalse>
+                          <Parameters />
+                        </SubParamsFalse>
+                        <SubParamsTrue>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Number of clusters">
+                                <Value>300</Value>
+                              </IntParam>
+                              <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Maximal number of iterations">
+                                <Value>10</Value>
+                              </IntParam>
+                              <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Number of restarts">
+                                <Value>1</Value>
+                              </IntParam>
+                            </ParameterGroup>
+                          </Parameters>
+                        </SubParamsTrue>
+                      </BoolWithSubParams>
+                    </ParameterGroup>
+                  </Parameters>
+                </SubParamsTrue>
+              </BoolWithSubParams>
+              <BoolWithSubParams Type="MqApi.Param.BoolWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns tree">
+                <Value>true</Value>
+                <SubParamsFalse>
+                  <Parameters />
+                </SubParamsFalse>
+                <SubParamsTrue>
+                  <Parameters>
+                    <ParameterGroup Name="" CollapsedDefault="false">
+                      <SingleChoiceWithSubParams Type="MqApi.Param.SingleChoiceWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Distance">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>Euclidean</Item>
+                          <Item>L1</Item>
+                          <Item>Maximum</Item>
+                          <Item>Lp</Item>
+                          <Item>Pearson correlation</Item>
+                          <Item>Spearman correlation</Item>
+                          <Item>Cosine</Item>
+                          <Item>Canberra</Item>
+                        </Values>
+                        <SubParams>
+                          <Parameters />
+                          <Parameters />
+                          <Parameters />
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="P">
+                                <Value>1.5</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                          <Parameters />
+                          <Parameters />
+                          <Parameters />
+                          <Parameters />
+                        </SubParams>
+                      </SingleChoiceWithSubParams>
+                      <SingleChoiceParam Type="MqApi.Param.SingleChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Linkage">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>Average</Item>
+                          <Item>Complete</Item>
+                          <Item>Single</Item>
+                        </Values>
+                      </SingleChoiceParam>
+                      <SingleChoiceParam Type="MqApi.Param.SingleChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Constraint">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>None</Item>
+                          <Item>Preserve order</Item>
+                          <Item>Preserve order (periodic)</Item>
+                        </Values>
+                      </SingleChoiceParam>
+                      <BoolWithSubParams Type="MqApi.Param.BoolWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Preprocess with k-means">
+                        <Value>true</Value>
+                        <SubParamsFalse>
+                          <Parameters />
+                        </SubParamsFalse>
+                        <SubParamsTrue>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Number of clusters">
+                                <Value>300</Value>
+                              </IntParam>
+                              <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Maximal number of iterations">
+                                <Value>10</Value>
+                              </IntParam>
+                              <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Number of restarts">
+                                <Value>1</Value>
+                              </IntParam>
+                            </ParameterGroup>
+                          </Parameters>
+                        </SubParamsTrue>
+                      </BoolWithSubParams>
+                    </ParameterGroup>
+                  </Parameters>
+                </SubParamsTrue>
+              </BoolWithSubParams>
+              <MultiChoiceMultiBinParam Type="MqApi.Param.MultiChoiceMultiBinParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Which columns to use">
+                <Value>
+                  <Items>
+                    <Item>0</Item>
+                    <Item>1</Item>
+                    <Item>2</Item>
+                    <Item>3</Item>
+                    <Item>4</Item>
+                    <Item>5</Item>
+                    <Item>6</Item>
+                    <Item>7</Item>
+                  </Items>
+                  <Items />
+                </Value>
+                <Values>
+                  <Item>Intensity Group04_1</Item>
+                  <Item>Intensity Group04_2</Item>
+                  <Item>Intensity Group04_3</Item>
+                  <Item>Intensity Group04_4</Item>
+                  <Item>Intensity Group15_1</Item>
+                  <Item>Intensity Group15_2</Item>
+                  <Item>Intensity Group15_3</Item>
+                  <Item>Intensity Group15_4</Item>
+                  <Item>Localization prob</Item>
+                  <Item>PEP</Item>
+                  <Item>Score</Item>
+                  <Item>Delta score</Item>
+                  <Item>Score for localization</Item>
+                  <Item>Mass error [ppm]</Item>
+                  <Item>Intensity</Item>
+                  <Item>Position</Item>
+                  <Item>Number Of Imputations</Item>
+                  <Item>-Log Student's T-test p-value Intensity Group04_Intensity Group15</Item>
+                  <Item>Student's T-test q-value Intensity Group04_Intensity Group15</Item>
+                  <Item>Student's T-test Difference Intensity Group04_Intensity Group15</Item>
+                  <Item>Student's T-test Test statistic Intensity Group04_Intensity Group15</Item>
+                </Values>
+                <Bins>
+                  <Item>Use for clustering</Item>
+                  <Item>Display in heat map but do not use for clustering</Item>
+                </Bins>
+              </MultiChoiceMultiBinParam>
+            </ParameterGroup>
+          </Parameters>
+        </AnalysisInfoXml>
+      </Analyses>
+    </WorkflowNodeXml>
+  </Nodes>
+  <Edges>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>1</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+  </Edges>
+  <EdgeFromNode>
+    <int>2</int>
+    <int>1</int>
+    <int>0</int>
+    <int>3</int>
+    <int>4</int>
+    <int>5</int>
+    <int>6</int>
+    <int>7</int>
+    <int>8</int>
+    <int>9</int>
+    <int>10</int>
+    <int>11</int>
+    <int>12</int>
+    <int>13</int>
+    <int>14</int>
+    <int>15</int>
+    <int>16</int>
+    <int>16</int>
+    <int>17</int>
+    <int>19</int>
+    <int>20</int>
+    <int>21</int>
+    <int>22</int>
+    <int>23</int>
+  </EdgeFromNode>
+  <EdgeToNode>
+    <int>3</int>
+    <int>2</int>
+    <int>1</int>
+    <int>4</int>
+    <int>5</int>
+    <int>6</int>
+    <int>7</int>
+    <int>8</int>
+    <int>9</int>
+    <int>10</int>
+    <int>11</int>
+    <int>12</int>
+    <int>13</int>
+    <int>14</int>
+    <int>15</int>
+    <int>16</int>
+    <int>17</int>
+    <int>18</int>
+    <int>19</int>
+    <int>20</int>
+    <int>21</int>
+    <int>22</int>
+    <int>23</int>
+    <int>24</int>
+  </EdgeToNode>
+  <NodesInputEdges>
+    <ArrayOfInt />
+    <ArrayOfInt>
+      <int>2</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>1</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>0</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>3</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>4</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>5</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>6</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>7</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>8</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>9</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>10</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>11</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>12</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>13</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>14</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>15</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>16</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>17</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>18</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>19</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>20</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>21</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>22</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>23</int>
+    </ArrayOfInt>
+  </NodesInputEdges>
+  <NodesOutputEdges>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>2</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>1</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>0</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>3</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>4</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>5</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>6</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>7</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>8</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>9</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>10</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>11</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>12</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>13</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>14</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>15</int>
+      </ArrayOfInt>
+      <ArrayOfInt />
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>16</int>
+      </ArrayOfInt>
+      <ArrayOfInt>
+        <int>17</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>18</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>19</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>20</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>21</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>22</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>23</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt />
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+  </NodesOutputEdges>
+  <Width>341</Width>
+  <Height>1013</Height>
+  <Serial>17</Serial>
+  <Version>3.0.1.0</Version>
+  <Keys>
+    <int>11</int>
+    <int>14</int>
+    <int>17</int>
+  </Keys>
+  <Values>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+  </Values>
+  <LegendColors />
+  <LegendTexts />
+  <ShowLegend>true</ShowLegend>
+  <LegendTitle>Legend</LegendTitle>
+  <ColorActivityNodes>true</ColorActivityNodes>
+</WorkflowDataXml>

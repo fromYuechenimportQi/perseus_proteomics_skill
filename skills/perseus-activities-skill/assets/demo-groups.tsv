@@ -1,0 +1,7 @@
+column	group
+LFQ intensity C1	Control
+LFQ intensity C2	Control
+LFQ intensity C3	Control
+LFQ intensity T1	Treatment
+LFQ intensity T2	Treatment
+LFQ intensity T3	Treatment

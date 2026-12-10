@@ -1,0 +1,8 @@
+LFQ intensity C1	LFQ intensity C2	LFQ intensity C3	LFQ intensity T1	LFQ intensity T2	LFQ intensity T3	Intensity C1	Only identified by site	Reverse	Potential contaminant	Majority protein IDs
+8	16	32	128	512	1024	8192				P_EFFECT
+16	32	64	16	32	64	8192				P_EQUAL
+8	0	32	32	64	128	8192				P_MISSING
+8	16	32	128	512	1024	8192	+			P_SITE
+8	16	32	128	512	1024	8192		+		P_REVERSE
+8	16	32	128	512	1024	8192			+	P_CONTAMINANT
+8	16	32	128	512	1024	8192	+	+		P_TWO_FLAGS

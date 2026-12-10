@@ -1,0 +1,1223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WorkflowDataXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Nodes>
+    <WorkflowNodeXml>
+      <TypeName>LoadNode</TypeName>
+      <Name>Generic matrix upload</Name>
+      <FillColor>-32</FillColor>
+      <LineColor>-10496</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>30</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <PerseusLoadMatrixParamWf Type="BaseLib.Param.PerseusLoadMatrixParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="File">
+            <Value>PATH_TO_INPUT/proteinGroups.txt
+Protein IDs;Majority protein IDs;Protein names;Gene names;Fasta headers;Number of proteins;Peptides;Razor + unique peptides;Unique peptides;Sequence coverage [%];Unique + razor sequence coverage [%];Unique sequence coverage [%];Mol. weight [kDa];Sequence length;PEP;Only identified by site;Reverse;Contaminant;Peptides Group01_01;Unique peptides Group01_01;Intensity Group01_01;LFQ intensity Group01_01;MS/MS Count Group01_01;Peptides Group01_02;Unique peptides Group01_02;Intensity Group01_02;LFQ intensity Group01_02;MS/MS Count Group01_02;Peptides Group01_03;Unique peptides Group01_03;Intensity Group01_03;LFQ intensity Group01_03;MS/MS Count Group01_03;Peptides Group02_01;Unique peptides Group02_01;Intensity Group02_01;LFQ intensity Group02_01;MS/MS Count Group02_01;Peptides Group02_02;Unique peptides Group02_02;Intensity Group02_02;LFQ intensity Group02_02;MS/MS Count Group02_02;Peptides Group02_03;Unique peptides Group02_03;Intensity Group02_03;LFQ intensity Group02_03;MS/MS Count Group02_03
+21;26;31;36;41;46
+6;7;8;9;10;11;12;14
+15;16;17
+0;1;2;3
+
+False</Value>
+            <MainFilterParameters>
+              <ArrayOfParameters />
+            </MainFilterParameters>
+            <NumericalFilterParameters>
+              <ArrayOfParameters />
+            </NumericalFilterParameters>
+          </PerseusLoadMatrixParamWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Limit rows">
+            <Value>false</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Number of rows">
+                    <Value>1000</Value>
+                  </IntParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix1</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>68</Y>
+      <Id>1</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on categorical column</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>106</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Column">
+            <Value>0</Value>
+            <Values>
+              <Item>Only identified by site</Item>
+              <Item>Reverse</Item>
+              <Item>Contaminant</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Remove matching rows</Item>
+              <Item>Keep matching rows</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical column</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix2</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>144</Y>
+      <Id>2</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on categorical column</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>182</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Column">
+            <Value>1</Value>
+            <Values>
+              <Item>Only identified by site</Item>
+              <Item>Reverse</Item>
+              <Item>Contaminant</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Remove matching rows</Item>
+              <Item>Keep matching rows</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical column</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>2</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix4</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>220</Y>
+      <Id>4</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Filter rows based on categorical column</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>258</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Column">
+            <Value>2</Value>
+            <Values>
+              <Item>Only identified by site</Item>
+              <Item>Reverse</Item>
+              <Item>Contaminant</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value />
+                    <Values />
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values" Repeats="false">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>+</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Remove matching rows</Item>
+              <Item>Keep matching rows</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Filter mode">
+            <Value>0</Value>
+            <Values>
+              <Item>Reduce matrix</Item>
+              <Item>Add categorical column</Item>
+              <Item>Split Matrix</Item>
+            </Values>
+          </SingleChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>4</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix5</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>296</Y>
+      <Id>5</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Categorical annotation rows</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>334</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Action">
+            <Value>0</Value>
+            <Values>
+              <Item>Create</Item>
+              <Item>Create from experiment name</Item>
+              <Item>Edit</Item>
+              <Item>Rename</Item>
+              <Item>Delete</Item>
+              <Item>Write template file</Item>
+              <Item>Read from file</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Row name">
+                    <Value>Grouping1</Value>
+                  </StringParamWf>
+                  <DictionaryStringValueParamWf Type="BaseLib.Param.DictionaryStringValueParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Values">
+                    <Value>
+                      <Dictionary>
+                        <Item>
+                          <Key>
+                            <string>LFQ intensity Group01_01</string>
+                          </Key>
+                          <Value>
+                            <string>grp1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>LFQ intensity Group01_02</string>
+                          </Key>
+                          <Value>
+                            <string>grp1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>LFQ intensity Group01_03</string>
+                          </Key>
+                          <Value>
+                            <string>grp1</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>LFQ intensity Group02_01</string>
+                          </Key>
+                          <Value>
+                            <string>grp2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>LFQ intensity Group02_02</string>
+                          </Key>
+                          <Value>
+                            <string>grp2</string>
+                          </Value>
+                        </Item>
+                        <Item>
+                          <Key>
+                            <string>LFQ intensity Group02_03</string>
+                          </Key>
+                          <Value>
+                            <string>grp2</string>
+                          </Value>
+                        </Item>
+                      </Dictionary>
+                    </Value>
+                  </DictionaryStringValueParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Name">
+                    <Value>Grouping</Value>
+                  </StringParamWf>
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Pattern">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>..._01,02,03</Item>
+                      <Item>(LFQ) intensity ..._01,02,03</Item>
+                      <Item>(Normalized) ratio H/L ..._01,02,03</Item>
+                      <Item>match regular expression</Item>
+                      <Item>replace regular expression</Item>
+                    </Values>
+                    <SubParams>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false" />
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Regex">
+                            <Value></Value>
+                          </StringParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Regex">
+                            <Value></Value>
+                          </StringParamWf>
+                          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Replace with">
+                            <Value></Value>
+                          </StringParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                    </SubParams>
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                    <SubParams />
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                  </SingleChoiceParamWf>
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="New name">
+                    <Value></Value>
+                  </StringParamWf>
+                  <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="New description">
+                    <Value></Value>
+                  </StringParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Category row">
+                    <Value>0</Value>
+                    <Values />
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <FileParamWf Type="BaseLib.Param.FileParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Output file">
+                    <Value>Groups.txt</Value>
+                  </FileParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <FileParamWf Type="BaseLib.Param.FileParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Input file">
+                    <Value></Value>
+                  </FileParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>5</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix6</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>372</Y>
+      <Id>6</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Transform</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>410</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Transformation">
+            <Value>log2(x)</Value>
+          </StringParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+            </Value>
+            <Values>
+              <Item>LFQ intensity Group01_01</Item>
+              <Item>LFQ intensity Group01_02</Item>
+              <Item>LFQ intensity Group01_03</Item>
+              <Item>LFQ intensity Group02_01</Item>
+              <Item>LFQ intensity Group02_02</Item>
+              <Item>LFQ intensity Group02_03</Item>
+              <Item>Peptides</Item>
+              <Item>Razor + unique peptides</Item>
+              <Item>Unique peptides</Item>
+              <Item>Sequence coverage [%]</Item>
+              <Item>Unique + razor sequence coverage [%]</Item>
+              <Item>Unique sequence coverage [%]</Item>
+              <Item>Mol. weight [kDa]</Item>
+              <Item>PEP</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>6</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix7</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>448</Y>
+      <Id>7</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Replace missing values from normal distribution</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>486</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Width">
+            <Value>0.3</Value>
+          </DoubleParamWf>
+          <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Down shift">
+            <Value>1.8</Value>
+          </DoubleParamWf>
+          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+            <Value>1</Value>
+            <Values>
+              <Item>Total matrix</Item>
+              <Item>Separately for each column</Item>
+            </Values>
+          </SingleChoiceParamWf>
+          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Columns" Repeats="false">
+            <Value>
+              <Item>0</Item>
+              <Item>1</Item>
+              <Item>2</Item>
+              <Item>3</Item>
+              <Item>4</Item>
+              <Item>5</Item>
+            </Value>
+            <Values>
+              <Item>LFQ intensity Group01_01</Item>
+              <Item>LFQ intensity Group01_02</Item>
+              <Item>LFQ intensity Group01_03</Item>
+              <Item>LFQ intensity Group02_01</Item>
+              <Item>LFQ intensity Group02_02</Item>
+              <Item>LFQ intensity Group02_03</Item>
+              <Item>Peptides</Item>
+              <Item>Razor + unique peptides</Item>
+              <Item>Unique peptides</Item>
+              <Item>Sequence coverage [%]</Item>
+              <Item>Unique + razor sequence coverage [%]</Item>
+              <Item>Unique sequence coverage [%]</Item>
+              <Item>Mol. weight [kDa]</Item>
+              <Item>PEP</Item>
+            </Values>
+          </MultiChoiceParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>7</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix8</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>524</Y>
+      <Id>8</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+      <Analyses>
+        <AnalysisInfoXml>
+          <Name>Principal component analysis</Name>
+          <Type>0</Type>
+          <Parameters>
+            <ParameterGroup Name="" CollapsedDefault="false">
+              <BoolWithSubParams Type="MqApi.Param.BoolWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Category enrichment in components">
+                <Value>false</Value>
+                <SubParamsFalse>
+                  <Parameters />
+                </SubParamsFalse>
+                <SubParamsTrue>
+                  <Parameters>
+                    <ParameterGroup Name="" CollapsedDefault="false">
+                      <IntParam Type="MqApi.Param.IntParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Number of components">
+                        <Value>5</Value>
+                      </IntParam>
+                      <SingleChoiceWithSubParams Type="MqApi.Param.SingleChoiceWithSubParams, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Cutoff method">
+                        <Value>1</Value>
+                        <Values>
+                          <Item>p-value</Item>
+                          <Item>Benjamini-Hochberg</Item>
+                        </Values>
+                        <SubParams>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="p-value threshold">
+                                <Value>0.05</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                          <Parameters>
+                            <ParameterGroup Name="" CollapsedDefault="false">
+                              <DoubleParam Type="MqApi.Param.DoubleParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Benjamini-Hochberg FDR">
+                                <Value>0.05</Value>
+                              </DoubleParam>
+                            </ParameterGroup>
+                          </Parameters>
+                        </SubParams>
+                      </SingleChoiceWithSubParams>
+                      <SingleChoiceParam Type="MqApi.Param.SingleChoiceParam, MqApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Relative enrichment">
+                        <Value>0</Value>
+                        <Values>
+                          <Item>&lt;None&gt;</Item>
+                          <Item>Protein IDs</Item>
+                          <Item>Majority protein IDs</Item>
+                          <Item>Protein names</Item>
+                          <Item>Gene names</Item>
+                        </Values>
+                      </SingleChoiceParam>
+                    </ParameterGroup>
+                  </Parameters>
+                </SubParamsTrue>
+              </BoolWithSubParams>
+            </ParameterGroup>
+          </Parameters>
+        </AnalysisInfoXml>
+      </Analyses>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix11</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>600</Y>
+      <Id>11</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>ProcessingNode</TypeName>
+      <Name>Two-sample tests</Name>
+      <FillColor>-983056</FillColor>
+      <LineColor>-14513374</LineColor>
+      <DataType>0</DataType>
+      <X>30</X>
+      <Y>562</Y>
+      <Parameters>
+        <ParameterGroup Name="" CollapsedDefault="false">
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Grouping">
+            <Value>0</Value>
+            <Values>
+              <Item>Grouping1</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="First group (right)" Repeats="true">
+                    <Value>
+                      <Item>0</Item>
+                    </Value>
+                    <Values>
+                      <Item>grp1</Item>
+                      <Item>grp2</Item>
+                    </Values>
+                  </MultiChoiceParamWf>
+                  <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Second groups mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Specify individual groups</Item>
+                      <Item>Single control group</Item>
+                      <Item>Complement</Item>
+                    </Values>
+                    <SubParams>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <MultiChoiceParamWf Type="BaseLib.Param.MultiChoiceParamWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Second group (left)" Repeats="true">
+                            <Value>
+                              <Item>1</Item>
+                            </Value>
+                            <Values>
+                              <Item>grp1</Item>
+                              <Item>grp2</Item>
+                            </Values>
+                          </MultiChoiceParamWf>
+                          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Paired">
+                            <Value>false</Value>
+                          </BoolParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters>
+                        <ParameterGroup Name="" CollapsedDefault="false">
+                          <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Second group (left)">
+                            <Value>1</Value>
+                            <Values>
+                              <Item>grp1</Item>
+                              <Item>grp2</Item>
+                            </Values>
+                          </SingleChoiceParamWf>
+                          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Paired">
+                            <Value>false</Value>
+                          </BoolParamWf>
+                        </ParameterGroup>
+                      </Parameters>
+                      <Parameters />
+                    </SubParams>
+                  </SingleChoiceWithSubParamsWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Test">
+            <Value>0</Value>
+            <Values>
+              <Item>Student's T-test</Item>
+              <Item>Welch's T-test</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="S0">
+                    <Value>0.1</Value>
+                  </DoubleParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Side">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Both</Item>
+                      <Item>Right</Item>
+                      <Item>Left</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="S0">
+                    <Value>0</Value>
+                  </DoubleParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Side">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Both</Item>
+                      <Item>Right</Item>
+                      <Item>Left</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Valid value filter">
+            <Value>true</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number of valid values">
+                    <Value>1</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. number mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>In total</Item>
+                      <Item>In both groups</Item>
+                      <Item>In at least one group</Item>
+                      <Item>In the first group</Item>
+                      <Item>In the second group</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage of valid values">
+                    <Value>0</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Min. percentage mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>In total</Item>
+                      <Item>In both groups</Item>
+                      <Item>In at least one group</Item>
+                      <Item>In the first group</Item>
+                      <Item>In the second group</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+          <SingleChoiceWithSubParamsWf Type="BaseLib.Param.SingleChoiceWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Use for truncation">
+            <Value>2</Value>
+            <Values>
+              <Item>p-value</Item>
+              <Item>Benjamini-Hochberg FDR</Item>
+              <Item>Permutation-based FDR</Item>
+            </Values>
+            <SubParams>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Threshold p-value">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="FDR">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Report q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                </ParameterGroup>
+              </Parameters>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <DoubleParamWf Type="BaseLibS.Param.DoubleParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="FDR">
+                    <Value>0.05</Value>
+                  </DoubleParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Report q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                  <IntParamWf Type="BaseLibS.Param.IntParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Number of randomizations">
+                    <Value>250</Value>
+                  </IntParamWf>
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Preserve grouping in randomizations">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>&lt;None&gt;</Item>
+                      <Item>Grouping1</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParams>
+          </SingleChoiceWithSubParamsWf>
+          <BoolWithSubParamsWf Type="BaseLib.Param.BoolWithSubParamsWf, BaseLib, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" Name="Calculate combined score">
+            <Value>false</Value>
+            <SubParamsFalse>
+              <Parameters />
+            </SubParamsFalse>
+            <SubParamsTrue>
+              <Parameters>
+                <ParameterGroup Name="" CollapsedDefault="false">
+                  <SingleChoiceParamWf Type="BaseLibS.Param.SingleChoiceParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Mode">
+                    <Value>0</Value>
+                    <Values>
+                      <Item>Product</Item>
+                      <Item>Best</Item>
+                    </Values>
+                  </SingleChoiceParamWf>
+                  <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Combined q-value">
+                    <Value>true</Value>
+                  </BoolParamWf>
+                </ParameterGroup>
+              </Parameters>
+            </SubParamsTrue>
+          </BoolWithSubParamsWf>
+          <BoolParamWf Type="BaseLibS.Param.BoolParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="-Log10 p-value">
+            <Value>true</Value>
+          </BoolParamWf>
+          <StringParamWf Type="BaseLibS.Param.StringParamWf, BaseLibS, Version=2.8.1.0, Culture=neutral, PublicKeyToken=null" Name="Suffix">
+            <Value></Value>
+          </StringParamWf>
+        </ParameterGroup>
+      </Parameters>
+      <Id>0</Id>
+      <DataInId>8</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+    <WorkflowNodeXml>
+      <TypeName>DataNode</TypeName>
+      <Name>matrix12</Name>
+      <FillColor>-2031617</FillColor>
+      <LineColor>-10185235</LineColor>
+      <DataType>0</DataType>
+      <X>140</X>
+      <Y>600</Y>
+      <Id>12</Id>
+      <DataInId>-1</DataInId>
+      <MatrixInId>-1</MatrixInId>
+    </WorkflowNodeXml>
+  </Nodes>
+  <Edges>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>0</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+    <WorkflowEdgeXml>
+      <DataType>0</DataType>
+      <FromOutputIndex>1</FromOutputIndex>
+      <ToInputIndex>0</ToInputIndex>
+    </WorkflowEdgeXml>
+  </Edges>
+  <EdgeFromNode>
+    <int>0</int>
+    <int>1</int>
+    <int>2</int>
+    <int>3</int>
+    <int>4</int>
+    <int>5</int>
+    <int>6</int>
+    <int>7</int>
+    <int>8</int>
+    <int>9</int>
+    <int>10</int>
+    <int>11</int>
+    <int>12</int>
+    <int>15</int>
+    <int>13</int>
+    <int>15</int>
+  </EdgeFromNode>
+  <EdgeToNode>
+    <int>1</int>
+    <int>2</int>
+    <int>3</int>
+    <int>4</int>
+    <int>5</int>
+    <int>6</int>
+    <int>7</int>
+    <int>8</int>
+    <int>9</int>
+    <int>10</int>
+    <int>11</int>
+    <int>12</int>
+    <int>13</int>
+    <int>14</int>
+    <int>15</int>
+    <int>16</int>
+  </EdgeToNode>
+  <NodesInputEdges>
+    <ArrayOfInt />
+    <ArrayOfInt>
+      <int>0</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>1</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>2</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>3</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>4</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>5</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>6</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>7</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>8</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>9</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>10</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>11</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>12</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>13</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>14</int>
+    </ArrayOfInt>
+    <ArrayOfInt>
+      <int>15</int>
+    </ArrayOfInt>
+  </NodesInputEdges>
+  <NodesOutputEdges>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>0</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>1</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>2</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>3</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>4</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>5</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>6</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>7</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>8</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>9</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>10</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>11</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>12</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>14</int>
+      </ArrayOfInt>
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt>
+        <int>13</int>
+      </ArrayOfInt>
+      <ArrayOfInt>
+        <int>15</int>
+      </ArrayOfInt>
+    </ArrayOfArrayOfInt>
+    <ArrayOfArrayOfInt>
+      <ArrayOfInt />
+    </ArrayOfArrayOfInt>
+  </NodesOutputEdges>
+  <Width>290</Width>
+  <Height>669</Height>
+  <Serial>12</Serial>
+  <Version>3.0.1.0</Version>
+  <Keys>
+    <int>8</int>
+    <int>12</int>
+    <int>11</int>
+  </Keys>
+  <Values>
+    <string>Matrix</string>
+    <string>Matrix</string>
+    <string>Matrix</string>
+  </Values>
+  <LegendColors />
+  <LegendTexts />
+  <ShowLegend>true</ShowLegend>
+  <LegendTitle>Legend</LegendTitle>
+  <ColorActivityNodes>true</ColorActivityNodes>
+</WorkflowDataXml>

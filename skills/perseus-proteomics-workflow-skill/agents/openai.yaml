@@ -1,0 +1,3 @@
+interface:
+  display_name: "Perseus Proteomics Workflows"
+  short_description: "Adapt and run Perseus proteomics session templates"
