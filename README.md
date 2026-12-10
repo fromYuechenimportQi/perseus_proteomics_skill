@@ -31,7 +31,6 @@ dotnet Perseus/bin/PerseusCmd.dll --load proteinGroups.txt --runSession dataset1
 | 补值 | 帮我根据正态分布补值。 |
 | 数据有效化（筛选有效值） | 请保留至少一个组中有效值比例达到 70% 的蛋白。 |
 | 差异分析 | 设置 `S0=0.1`，对所有处理组分别与对照组进行差异分析。 |
-| 画图 | 请对样本做一个 PCA，并绘制 PC1–PC2 散点图。 |
 | 运行差异分析 Pipeline | 请完成差异分析 Pipeline。 |
 
 **差异分析 Pipeline** 依次对 `LFQ intensity` 列进行 Log2 转换、按有效值筛选蛋白、填补缺失值，并执行基于 `S0` 的双样本 t 检验。
