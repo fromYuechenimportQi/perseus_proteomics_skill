@@ -1,6 +1,8 @@
 # perseus_proteomics_skill
 
-Agent skills for proteomics researchers using Perseus 3.0.
+Perseus is software for downstream analysis of mass spectrometry-based proteomics data, with tools for normalization, statistical testing, and visualization. [Introduction to Perseus](https://cox-labs.github.io/coxdocs/perseus_instructions.html)
+
+This project provides a set of agent skills that help proteomics researchers build workflows and run them with Perseus 3.0.
 
 [Install with an agent](#agent-install) · [简体中文](README.md)
 

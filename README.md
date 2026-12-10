@@ -1,6 +1,8 @@
 # perseus_proteomics_skill
 
-面向蛋白质组学科研工作者的 Perseus 3.0 Agent 技能。
+Perseus 是一款用于质谱蛋白质组学数据下游分析的软件，支持数据归一化、统计检验和可视化。[Perseus 软件介绍](https://cox-labs.github.io/coxdocs/perseus_instructions.html)
+
+本项目提供一套 Agent 技能，帮助蛋白质组学研究人员构建工作流，并调用 Perseus 3.0 执行分析。
 
 [交给 Agent 安装](#agent-install) · [English](README_EN.md)
 
@@ -33,6 +35,18 @@ dotnet Perseus/bin/PerseusCmd.dll --load proteinGroups.txt --runSession dataset1
 | 运行差异分析 Pipeline | 请完成差异分析 Pipeline。 |
 
 **差异分析 Pipeline** 依次对 `LFQ intensity` 列进行 Log2 转换、按有效值筛选蛋白、填补缺失值，并执行基于 `S0` 的双样本 t 检验。
+
+## 项目依赖
+
+本仓库的 Perseus 工作流已在 Windows 上验证。
+
+| 依赖 | 版本和用途 | 下载 |
+| --- | --- | --- |
+| Perseus 3.0 | 使用 `3.0.1.0`，完整解压后通过 `bin/PerseusCmd.dll` 运行分析。 | [Perseus 下载](https://maxquant.org/download_asset/perseus/latest) |
+| Python | `3.9` 或更新版本。仓库安装器和辅助脚本使用 Python 标准库。 | [Python 下载](https://www.python.org/downloads/) |
+| .NET | `PerseusCmd` 需要 .NET 8 Runtime。Windows 版 .NET 8 Desktop Runtime 包含命令行所需的运行时，也支持 Perseus 图形界面。 | [Microsoft .NET 8 下载](https://dotnet.microsoft.com/zh-cn/download/dotnet/8.0) |
+| Git | 通过 `git clone` 获取仓库时使用。 | [Git 下载](https://git-scm.com/downloads) |
+| Node.js 和 npm | 用于 `npx` 手动安装。`skills@1.10.1` 要求 Node.js `22.20.0` 或更新版本。 | [Node.js 下载](https://nodejs.org/en/download) |
 
 ## 安装
 

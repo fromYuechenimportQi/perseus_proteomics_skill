@@ -31,3 +31,11 @@ description: 查找和复用总蛋白质组工作流，包括 MaxQuant DDA 和 D
 3. 使用共享配置提供的 `$cli`，执行 `dotnet $cli --runSession <会话副本.session.xml> --save <结果基名>`。核对 CLI 日志、结果矩阵及分析输出。需要交付 TSV 时，把导出节点接到指定结果矩阵上。
 
 需要查询活动、修改会话结构或按输入生成新会话时，使用 [Perseus 活动与会话 XML 技能](../perseus-activities-skill/SKILL.md)。
+
+## 报告撰写
+
+完成分析并核对产出后，向用户汇报以下信息。
+
+1. **文件路径**。提供实际运行的 `.session.xml`、结果文件和已保存的中间文件的绝对路径链接，并注明用途。若生成了 `.sps` 或计算后会话 XML，一并列出。
+2. **在 Perseus 中复现**。指导用户通过 **File → Open session** 打开 `.session.xml`，选中输入矩阵的载入节点，在 **Edit parameters** 中核对路径，然后单击 **Calculate** 复算。提示保留原始输入和辅助文件，并附上当前 Perseus 安装目录中 `New_features_in_Perseus3.pdf` 的链接（第 7–8 页）。
+3. **实际分析参数**。依据本次运行的会话和日志，按步骤汇报实际设置。列明每组样本及重复数、筛选阈值、补值方法与参数（如逐列模式、`Width` 和 `Down shift`）、差异检验及比较方向、`S0`、FDR 校正方法与阈值，以及适用时的置换次数。标明跳过的步骤和未启用的设置。
